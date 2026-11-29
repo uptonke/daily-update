@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2.0",
-  "date_utc": "2026-11-28",
-  "generated_at_utc": "2026-11-28T22:01:10Z",
+  "date_utc": "2026-11-29",
+  "generated_at_utc": "2026-11-29T22:01:18Z",
   "pipeline": {
     "name": "daily_sentiment_data_fetch",
     "anchor_keyword": "Federal Reserve",
@@ -51,17 +51,17 @@
   "source_health": {
     "polymarket": {
       "status": "ok",
-      "row_count": 19,
-      "ok_count": 19,
+      "row_count": 15,
+      "ok_count": 15,
       "empty_count": 0,
       "error_count": 0
     },
     "google_trends": {
-      "status": "ok",
+      "status": "partial",
       "row_count": 14,
-      "ok_count": 14,
+      "ok_count": 6,
       "empty_count": 0,
-      "error_count": 0
+      "error_count": 10
     },
     "wikipedia_pageviews": {
       "status": "ok",
@@ -89,219 +89,104 @@
       },
       "summary": {
         "fetched_rows_before_filter": 100,
-        "kept_rows_after_filter": 19,
-        "excluded_rows_after_filter": 81,
+        "kept_rows_after_filter": 15,
+        "excluded_rows_after_filter": 85,
         "top_questions_by_volume_24h": [
           {
-            "question": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
-            "volume_24h": 1636285.127002,
+            "question": "Will PP win the most seats in the 2026 Spanish general election?",
+            "volume_24h": 1074154.580394,
+            "yes_price": 0.9995,
+            "market_type": "binary"
+          },
+          {
+            "question": "Will PSOE win the most seats in the 2026 Spanish general election?",
+            "volume_24h": 672626.9823400001,
+            "yes_price": 0.0005,
+            "market_type": "binary"
+          },
+          {
+            "question": "Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting?",
+            "volume_24h": 389703.483,
             "yes_price": 0.0015,
             "market_type": "binary"
           },
           {
-            "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
-            "volume_24h": 481129.24276200007,
-            "yes_price": 0.0385,
+            "question": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
+            "volume_24h": 283795.139,
+            "yes_price": 0.0015,
             "market_type": "binary"
           },
           {
-            "question": "Will JD Vance win the 2028 US Presidential Election?",
-            "volume_24h": 321625.80429,
-            "yes_price": 0.095,
-            "market_type": "binary"
-          },
-          {
-            "question": "Will Kuomintang (KMT) win the most head of local government elections in the 2026 Taiwan local elections?",
-            "volume_24h": 279830.362416,
-            "yes_price": 0.9765,
-            "market_type": "binary"
-          },
-          {
-            "question": "Trump out as President before 2027?",
-            "volume_24h": 279386.4148910001,
-            "yes_price": 0.017,
+            "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
+            "volume_24h": 212238.73064,
+            "yes_price": 0.0175,
             "market_type": "binary"
           }
         ],
         "top_excluded_by_volume_24h": [
           {
-            "question": "Will Real Madrid CF win on 2026-11-28?",
-            "volume_24h": 2036370.1148040004,
-            "yes_price": 0.0005,
-            "market_type": "binary",
+            "question": "Dota 2: Team Liquid vs Team Yandex (BO5) - BLAST Slam Playoffs",
+            "volume_24h": 4002405.9270099998,
+            "yes_price": null,
+            "market_type": "non_binary",
             "reason": "expired"
           },
           {
-            "question": "Will Deportivo Alavés win on 2026-11-28?",
-            "volume_24h": 851196.909612,
-            "yes_price": 0.9995,
-            "market_type": "binary",
-            "reason": "expired"
-          },
-          {
-            "question": "Will Lille OSC win on 2026-11-28?",
-            "volume_24h": 692763.481528,
-            "yes_price": 0.0005,
-            "market_type": "binary",
-            "reason": "expired"
-          },
-          {
-            "question": "Predict.fun FDV above $1B one day after launch?",
-            "volume_24h": 560810.457852,
-            "yes_price": 0.472,
+            "question": "Will Pedro Sánchez be the next Prime Minister of Spain?",
+            "volume_24h": 1666999.914826,
+            "yes_price": 0.0025,
             "market_type": "binary",
             "reason": "low_public_impact_or_unclear_relevance"
           },
           {
-            "question": "Magic vs. Wizards",
-            "volume_24h": 545663.786536,
+            "question": "Lakers vs. Grizzlies",
+            "volume_24h": 1297230.494464,
             "yes_price": null,
             "market_type": "non_binary",
             "reason": "expired"
+          },
+          {
+            "question": "Seahawks vs. 49ers",
+            "volume_24h": 1279113.4652200001,
+            "yes_price": null,
+            "market_type": "non_binary",
+            "reason": "expired"
+          },
+          {
+            "question": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
+            "volume_24h": 1014291.9542880002,
+            "yes_price": 0.9835,
+            "market_type": "binary",
+            "reason": "low_public_impact_or_unclear_relevance"
           }
         ],
         "excluded_reason_breakdown": {
-          "expired": 41,
-          "low_public_impact_or_unclear_relevance": 22,
-          "sports_or_match_noise": 18
+          "expired": 32,
+          "low_public_impact_or_unclear_relevance": 40,
+          "sports_or_match_noise": 13
         },
-        "binary_markets": 19,
+        "binary_markets": 15,
         "non_binary_markets": 0
       },
       "data": [
-        {
-          "source": "polymarket",
-          "id": "3215006",
-          "question": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
-          "slug": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808634",
-          "market_type": "binary",
-          "yes_price": 0.0015,
-          "no_price": 0.9985,
-          "outcomes": [
-            "Yes",
-            "No"
-          ],
-          "outcome_prices": [
-            0.0015,
-            0.9985
-          ],
-          "volume_24h": 1636285.127002,
-          "liquidity": 1139631.49397,
-          "active": true,
-          "closed": false,
-          "end_date": "2026-12-09T23:59:00Z",
-          "status": "ok"
-        },
-        {
-          "source": "polymarket",
-          "id": "3215007",
-          "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
-          "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-december-2026-meeting-20260729232808635",
-          "market_type": "binary",
-          "yes_price": 0.0385,
-          "no_price": 0.9615,
-          "outcomes": [
-            "Yes",
-            "No"
-          ],
-          "outcome_prices": [
-            0.0385,
-            0.9615
-          ],
-          "volume_24h": 481129.24276200007,
-          "liquidity": 959725.42612,
-          "active": true,
-          "closed": false,
-          "end_date": "2026-12-09T23:59:00Z",
-          "status": "ok"
-        },
-        {
-          "source": "polymarket",
-          "id": "561229",
-          "question": "Will JD Vance win the 2028 US Presidential Election?",
-          "slug": "will-jd-vance-win-the-2028-us-presidential-election",
-          "market_type": "binary",
-          "yes_price": 0.095,
-          "no_price": 0.905,
-          "outcomes": [
-            "Yes",
-            "No"
-          ],
-          "outcome_prices": [
-            0.095,
-            0.905
-          ],
-          "volume_24h": 321625.80429,
-          "liquidity": 774780.98473,
-          "active": true,
-          "closed": false,
-          "end_date": "2028-11-08T04:59:00Z",
-          "status": "ok"
-        },
-        {
-          "source": "polymarket",
-          "id": "814612",
-          "question": "Will Kuomintang (KMT) win the most head of local government elections in the 2026 Taiwan local elections?",
-          "slug": "will-kuomintang-kmt-win-the-most-head-of-local-government-elections-in-the-2026-taiwan-local-elections",
-          "market_type": "binary",
-          "yes_price": 0.9765,
-          "no_price": 0.0235,
-          "outcomes": [
-            "Yes",
-            "No"
-          ],
-          "outcome_prices": [
-            0.9765,
-            0.0235
-          ],
-          "volume_24h": 279830.362416,
-          "liquidity": 50824.58922,
-          "active": true,
-          "closed": false,
-          "end_date": "2026-11-29T04:59:00Z",
-          "status": "ok"
-        },
-        {
-          "source": "polymarket",
-          "id": "666861",
-          "question": "Trump out as President before 2027?",
-          "slug": "trump-out-as-president-before-2027",
-          "market_type": "binary",
-          "yes_price": 0.017,
-          "no_price": 0.983,
-          "outcomes": [
-            "Yes",
-            "No"
-          ],
-          "outcome_prices": [
-            0.017,
-            0.983
-          ],
-          "volume_24h": 279386.4148910001,
-          "liquidity": 283177.05141,
-          "active": true,
-          "closed": false,
-          "end_date": "2027-01-01T04:59:00Z",
-          "status": "ok"
-        },
         {
           "source": "polymarket",
           "id": "5336561",
           "question": "Will PP win the most seats in the 2026 Spanish general election?",
           "slug": "will-pp-win-the-most-seats-in-the-2026-spanish-general-election",
           "market_type": "binary",
-          "yes_price": 0.735,
-          "no_price": 0.265,
+          "yes_price": 0.9995,
+          "no_price": 0.0005,
           "outcomes": [
             "Yes",
             "No"
           ],
           "outcome_prices": [
-            0.735,
-            0.265
+            0.9995,
+            0.0005
           ],
-          "volume_24h": 243148.69194900003,
-          "liquidity": 205432.7452,
+          "volume_24h": 1074154.580394,
+          "liquidity": 152669.82195,
           "active": true,
           "closed": false,
           "end_date": "2026-11-30T04:59:00Z",
@@ -309,48 +194,25 @@
         },
         {
           "source": "polymarket",
-          "id": "3215009",
-          "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
-          "slug": "will-the-fed-increase-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808637",
+          "id": "5336560",
+          "question": "Will PSOE win the most seats in the 2026 Spanish general election?",
+          "slug": "will-psoe-win-the-most-seats-in-the-2026-spanish-general-election",
           "market_type": "binary",
-          "yes_price": 0.0185,
-          "no_price": 0.9815,
+          "yes_price": 0.0005,
+          "no_price": 0.9995,
           "outcomes": [
             "Yes",
             "No"
           ],
           "outcome_prices": [
-            0.0185,
-            0.9815
+            0.0005,
+            0.9995
           ],
-          "volume_24h": 234493.29909700004,
-          "liquidity": 750402.57404,
+          "volume_24h": 672626.9823400001,
+          "liquidity": 181632.55897,
           "active": true,
           "closed": false,
-          "end_date": "2026-12-09T23:59:00Z",
-          "status": "ok"
-        },
-        {
-          "source": "polymarket",
-          "id": "3215008",
-          "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
-          "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636",
-          "market_type": "binary",
-          "yes_price": 0.945,
-          "no_price": 0.055,
-          "outcomes": [
-            "Yes",
-            "No"
-          ],
-          "outcome_prices": [
-            0.945,
-            0.055
-          ],
-          "volume_24h": 203543.77012199996,
-          "liquidity": 1727129.9954,
-          "active": true,
-          "closed": false,
-          "end_date": "2026-12-09T23:59:00Z",
+          "end_date": "2026-11-30T04:59:00Z",
           "status": "ok"
         },
         {
@@ -369,8 +231,8 @@
             0.0015,
             0.9985
           ],
-          "volume_24h": 189613.049,
-          "liquidity": 443059.75325,
+          "volume_24h": 389703.483,
+          "liquidity": 329932.31438,
           "active": true,
           "closed": false,
           "end_date": "2026-12-09T23:59:00Z",
@@ -378,71 +240,71 @@
         },
         {
           "source": "polymarket",
-          "id": "679028",
-          "question": "Will François Hollande win the 2027 French presidential election?",
-          "slug": "will-franois-hollande-win-the-2027-french-presidential-election",
+          "id": "3215006",
+          "question": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
+          "slug": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808634",
           "market_type": "binary",
-          "yes_price": 0.078,
-          "no_price": 0.922,
+          "yes_price": 0.0015,
+          "no_price": 0.9985,
           "outcomes": [
             "Yes",
             "No"
           ],
           "outcome_prices": [
-            0.078,
-            0.922
+            0.0015,
+            0.9985
           ],
-          "volume_24h": 186542.29090499997,
-          "liquidity": 251970.88162,
+          "volume_24h": 283795.139,
+          "liquidity": 1271565.57653,
           "active": true,
           "closed": false,
-          "end_date": "2027-04-19T03:59:00Z",
+          "end_date": "2026-12-09T23:59:00Z",
           "status": "ok"
         },
         {
           "source": "polymarket",
-          "id": "5336560",
-          "question": "Will PSOE win the most seats in the 2026 Spanish general election?",
-          "slug": "will-psoe-win-the-most-seats-in-the-2026-spanish-general-election",
+          "id": "3215009",
+          "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
+          "slug": "will-the-fed-increase-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808637",
           "market_type": "binary",
-          "yes_price": 0.265,
-          "no_price": 0.735,
+          "yes_price": 0.0175,
+          "no_price": 0.9825,
           "outcomes": [
             "Yes",
             "No"
           ],
           "outcome_prices": [
-            0.265,
-            0.735
+            0.0175,
+            0.9825
           ],
-          "volume_24h": 164505.276109,
-          "liquidity": 205671.6741,
+          "volume_24h": 212238.73064,
+          "liquidity": 689473.58672,
           "active": true,
           "closed": false,
-          "end_date": "2026-11-30T04:59:00Z",
+          "end_date": "2026-12-09T23:59:00Z",
           "status": "ok"
         },
         {
           "source": "polymarket",
-          "id": "679027",
-          "question": "Will Bruno Retailleau win the 2027 French presidential election?",
-          "slug": "will-bruno-retailleau-win-the-2027-french-presidential-election",
+          "id": "3215007",
+          "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
+          "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-december-2026-meeting-20260729232808635",
           "market_type": "binary",
-          "yes_price": 0.0045,
-          "no_price": 0.9955,
+          "yes_price": 0.035,
+          "no_price": 0.965,
           "outcomes": [
             "Yes",
             "No"
           ],
           "outcome_prices": [
-            0.0045,
-            0.9955
+            0.035,
+            0.965
           ],
-          "volume_24h": 151878.04,
-          "liquidity": 379447.18225,
+          "volume_24h": 176073.12030000004,
+          "liquidity": 785267.4153,
           "active": true,
           "closed": false,
-          "end_date": "2027-04-19T03:59:00Z",
+          "end_date": "2026-12-09T23:59:00Z",
           "status": "ok"
         },
         {
@@ -451,18 +313,18 @@
           "question": "Will David Lisnard win the 2027 French presidential election?",
           "slug": "will-david-lisnard-win-the-2027-french-presidential-election",
           "market_type": "binary",
-          "yes_price": 0.2555,
-          "no_price": 0.7445,
+          "yes_price": 0.2155,
+          "no_price": 0.7845,
           "outcomes": [
             "Yes",
             "No"
           ],
           "outcome_prices": [
-            0.2555,
-            0.7445
+            0.2155,
+            0.7845
           ],
-          "volume_24h": 147032.963904,
-          "liquidity": 418202.19205,
+          "volume_24h": 175680.996945,
+          "liquidity": 336233.48046,
           "active": true,
           "closed": false,
           "end_date": "2027-04-19T03:59:00Z",
@@ -474,18 +336,18 @@
           "question": "Israel x Iran ceasefire continues through November 30?",
           "slug": "israel-x-iran-ceasefire-continues-through-november-30",
           "market_type": "binary",
-          "yes_price": 0.979,
-          "no_price": 0.021,
+          "yes_price": 0.99,
+          "no_price": 0.01,
           "outcomes": [
             "Yes",
             "No"
           ],
           "outcome_prices": [
-            0.979,
-            0.021
+            0.99,
+            0.01
           ],
-          "volume_24h": 138450.625536,
-          "liquidity": 76199.74226,
+          "volume_24h": 149662.358235,
+          "liquidity": 69384.76542,
           "active": true,
           "closed": false,
           "end_date": "2026-11-30T20:29:00Z",
@@ -493,32 +355,78 @@
         },
         {
           "source": "polymarket",
-          "id": "814613",
-          "question": "Will the Democratic Progressive Party (DPP) win the most head of local government elections in the 2026 Taiwan local elections?",
-          "slug": "will-the-democratic-progressive-party-dpp-win-the-most-head-of-local-government-elections-in-the-2026-taiwan-local-elections",
+          "id": "3215008",
+          "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
+          "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636",
           "market_type": "binary",
-          "yes_price": 0.013,
-          "no_price": 0.987,
+          "yes_price": 0.945,
+          "no_price": 0.055,
           "outcomes": [
             "Yes",
             "No"
           ],
           "outcome_prices": [
-            0.013,
-            0.987
+            0.945,
+            0.055
           ],
-          "volume_24h": 97100.562683,
-          "liquidity": 57626.34689,
+          "volume_24h": 141021.826834,
+          "liquidity": 1907148.2743,
           "active": true,
           "closed": false,
-          "end_date": "2026-11-29T04:59:00Z",
+          "end_date": "2026-12-09T23:59:00Z",
           "status": "ok"
         },
         {
           "source": "polymarket",
-          "id": "679065",
-          "question": "Will Emmanuel Macron win the 2027 French presidential election?",
-          "slug": "will-emmanuel-macron-win-the-2027-french-presidential-election",
+          "id": "5621387",
+          "question": "Spain General Election: PP + Vox Majority?",
+          "slug": "spain-general-election-pp-vox-majority",
+          "market_type": "binary",
+          "yes_price": 0.998,
+          "no_price": 0.002,
+          "outcomes": [
+            "Yes",
+            "No"
+          ],
+          "outcome_prices": [
+            0.998,
+            0.002
+          ],
+          "volume_24h": 127620.13427099999,
+          "liquidity": 52036.2731,
+          "active": true,
+          "closed": false,
+          "end_date": "2026-11-30T04:59:00Z",
+          "status": "ok"
+        },
+        {
+          "source": "polymarket",
+          "id": "679028",
+          "question": "Will François Hollande win the 2027 French presidential election?",
+          "slug": "will-franois-hollande-win-the-2027-french-presidential-election",
+          "market_type": "binary",
+          "yes_price": 0.0615,
+          "no_price": 0.9385,
+          "outcomes": [
+            "Yes",
+            "No"
+          ],
+          "outcome_prices": [
+            0.0615,
+            0.9385
+          ],
+          "volume_24h": 117489.69314899998,
+          "liquidity": 246772.90855,
+          "active": true,
+          "closed": false,
+          "end_date": "2027-04-19T03:59:00Z",
+          "status": "ok"
+        },
+        {
+          "source": "polymarket",
+          "id": "5336562",
+          "question": "Will Vox win the most seats in the 2026 Spanish general election?",
+          "slug": "will-vox-win-the-most-seats-in-the-2026-spanish-general-election",
           "market_type": "binary",
           "yes_price": 0.0005,
           "no_price": 0.9995,
@@ -530,8 +438,31 @@
             0.0005,
             0.9995
           ],
-          "volume_24h": 86734.29,
-          "liquidity": 332379.17388,
+          "volume_24h": 103167.633952,
+          "liquidity": 57882.82472,
+          "active": true,
+          "closed": false,
+          "end_date": "2026-11-30T04:59:00Z",
+          "status": "ok"
+        },
+        {
+          "source": "polymarket",
+          "id": "679027",
+          "question": "Will Bruno Retailleau win the 2027 French presidential election?",
+          "slug": "will-bruno-retailleau-win-the-2027-french-presidential-election",
+          "market_type": "binary",
+          "yes_price": 0.004,
+          "no_price": 0.996,
+          "outcomes": [
+            "Yes",
+            "No"
+          ],
+          "outcome_prices": [
+            0.004,
+            0.996
+          ],
+          "volume_24h": 102099.66225,
+          "liquidity": 378370.33767,
           "active": true,
           "closed": false,
           "end_date": "2027-04-19T03:59:00Z",
@@ -539,78 +470,55 @@
         },
         {
           "source": "polymarket",
-          "id": "665374",
-          "question": "Will the U.S. invade Iran before 2027?",
-          "slug": "will-the-us-invade-iran-before-2027",
+          "id": "5684938",
+          "question": "Spain General Election: PP + Vox get 50%+ of Vote?",
+          "slug": "spain-general-election-pp-vox-get-50-of-vote",
           "market_type": "binary",
-          "yes_price": 0.055,
-          "no_price": 0.945,
+          "yes_price": 0.0065,
+          "no_price": 0.9935,
           "outcomes": [
             "Yes",
             "No"
           ],
           "outcome_prices": [
-            0.055,
-            0.945
+            0.0065,
+            0.9935
           ],
-          "volume_24h": 86269.42842000001,
-          "liquidity": 255363.5453,
+          "volume_24h": 97350.732722,
+          "liquidity": 46183.73438,
+          "active": true,
+          "closed": false,
+          "end_date": "2026-11-30T04:59:00Z",
+          "status": "ok"
+        },
+        {
+          "source": "polymarket",
+          "id": "1535973",
+          "question": "Iran leadership change by December 31, 2026?",
+          "slug": "iran-leadership-change-by-december-31-974-976-658-482-568-685-996-469-827",
+          "market_type": "binary",
+          "yes_price": 0.045,
+          "no_price": 0.955,
+          "outcomes": [
+            "Yes",
+            "No"
+          ],
+          "outcome_prices": [
+            0.045,
+            0.955
+          ],
+          "volume_24h": 82763.988523,
+          "liquidity": 98983.5496,
           "active": true,
           "closed": false,
           "end_date": "2027-01-01T04:59:00Z",
-          "status": "ok"
-        },
-        {
-          "source": "polymarket",
-          "id": "679026",
-          "question": "Will Gabriel Attal win the 2027 French presidential election?",
-          "slug": "will-gabriel-attal-win-the-2027-french-presidential-election",
-          "market_type": "binary",
-          "yes_price": 0.0035,
-          "no_price": 0.9965,
-          "outcomes": [
-            "Yes",
-            "No"
-          ],
-          "outcome_prices": [
-            0.0035,
-            0.9965
-          ],
-          "volume_24h": 79872.648666,
-          "liquidity": 512838.35721,
-          "active": true,
-          "closed": false,
-          "end_date": "2027-04-19T03:59:00Z",
-          "status": "ok"
-        },
-        {
-          "source": "polymarket",
-          "id": "6976258",
-          "question": "Will Chiang Wan-an win the 2026 Taipei Mayoral Election by between 4% and 8%?",
-          "slug": "will-chiang-wan-an-win-the-2026-taipei-mayoral-election-4-8-20261103233704873",
-          "market_type": "binary",
-          "yes_price": 0.0045,
-          "no_price": 0.9955,
-          "outcomes": [
-            "Yes",
-            "No"
-          ],
-          "outcome_prices": [
-            0.0045,
-            0.9955
-          ],
-          "volume_24h": 77140.21591,
-          "liquidity": 46385.41763,
-          "active": true,
-          "closed": false,
-          "end_date": "2026-11-29T04:59:00Z",
           "status": "ok"
         }
       ],
       "errors": []
     },
     "google_trends": {
-      "status": "ok",
+      "status": "partial",
       "meta": {
         "timeframe": "now 1-d",
         "geo": "global",
@@ -623,29 +531,29 @@
         "total_rows": 14,
         "top_keywords_by_anchor_normalized_mean_24h": [
           {
-            "keyword": "gold price",
-            "score_mean_24h_anchor_normalized": 13153.95,
-            "score_last_anchor_normalized": null
+            "keyword": "inflation",
+            "score_mean_24h_anchor_normalized": 1043.13,
+            "score_last_anchor_normalized": 880.0
           },
           {
-            "keyword": "interest rate",
-            "score_mean_24h_anchor_normalized": 1582.89,
-            "score_last_anchor_normalized": null
+            "keyword": "China US",
+            "score_mean_24h_anchor_normalized": 217.5,
+            "score_last_anchor_normalized": 200.0
           },
           {
-            "keyword": "recession",
-            "score_mean_24h_anchor_normalized": 1410.53,
-            "score_last_anchor_normalized": null
+            "keyword": "OPEC",
+            "score_mean_24h_anchor_normalized": 147.15,
+            "score_last_anchor_normalized": 80.56
           },
           {
-            "keyword": "oil price",
-            "score_mean_24h_anchor_normalized": 1302.65,
-            "score_last_anchor_normalized": 1166.67
+            "keyword": "China economy",
+            "score_mean_24h_anchor_normalized": 11.42,
+            "score_last_anchor_normalized": 50.0
           },
           {
-            "keyword": "NATO",
-            "score_mean_24h_anchor_normalized": 1146.14,
-            "score_last_anchor_normalized": 2100.0
+            "keyword": "AI regulation",
+            "score_mean_24h_anchor_normalized": 4.22,
+            "score_last_anchor_normalized": 0.0
           }
         ]
       },
@@ -655,132 +563,132 @@
           "keyword": "Iran war",
           "anchor_keyword": "Federal Reserve",
           "chunk_index": 0,
-          "score_mean_24h_raw": 31.93,
-          "score_last_raw": 35.0,
-          "anchor_mean_24h_raw": 4.82,
-          "anchor_last_raw": 3.0,
-          "score_mean_24h_anchor_normalized": 662.86,
-          "score_last_anchor_normalized": 1166.67,
-          "status": "ok",
-          "error": null,
-          "notes": "Anchor-normalized scores are rough cross-chunk calibration, not official globally comparable Google Trends scores."
+          "score_mean_24h_raw": null,
+          "score_last_raw": null,
+          "anchor_mean_24h_raw": null,
+          "anchor_last_raw": null,
+          "score_mean_24h_anchor_normalized": null,
+          "score_last_anchor_normalized": null,
+          "status": "error",
+          "error": "The request failed: Google returned a response with code 429",
+          "notes": "Chunk-level request failed after retries."
         },
         {
           "source": "google_trends",
           "keyword": "Ukraine war",
           "anchor_keyword": "Federal Reserve",
           "chunk_index": 0,
-          "score_mean_24h_raw": 24.99,
-          "score_last_raw": 31.0,
-          "anchor_mean_24h_raw": 4.82,
-          "anchor_last_raw": 3.0,
-          "score_mean_24h_anchor_normalized": 518.8,
-          "score_last_anchor_normalized": 1033.33,
-          "status": "ok",
-          "error": null,
-          "notes": "Anchor-normalized scores are rough cross-chunk calibration, not official globally comparable Google Trends scores."
+          "score_mean_24h_raw": null,
+          "score_last_raw": null,
+          "anchor_mean_24h_raw": null,
+          "anchor_last_raw": null,
+          "score_mean_24h_anchor_normalized": null,
+          "score_last_anchor_normalized": null,
+          "status": "error",
+          "error": "The request failed: Google returned a response with code 429",
+          "notes": "Chunk-level request failed after retries."
         },
         {
           "source": "google_trends",
           "keyword": "NATO",
           "anchor_keyword": "Federal Reserve",
           "chunk_index": 0,
-          "score_mean_24h_raw": 55.21,
-          "score_last_raw": 63.0,
-          "anchor_mean_24h_raw": 4.82,
-          "anchor_last_raw": 3.0,
-          "score_mean_24h_anchor_normalized": 1146.14,
-          "score_last_anchor_normalized": 2100.0,
-          "status": "ok",
-          "error": null,
-          "notes": "Anchor-normalized scores are rough cross-chunk calibration, not official globally comparable Google Trends scores."
+          "score_mean_24h_raw": null,
+          "score_last_raw": null,
+          "anchor_mean_24h_raw": null,
+          "anchor_last_raw": null,
+          "score_mean_24h_anchor_normalized": null,
+          "score_last_anchor_normalized": null,
+          "status": "error",
+          "error": "The request failed: Google returned a response with code 429",
+          "notes": "Chunk-level request failed after retries."
         },
         {
           "source": "google_trends",
           "keyword": "oil price",
           "anchor_keyword": "Federal Reserve",
           "chunk_index": 0,
-          "score_mean_24h_raw": 62.74,
-          "score_last_raw": 35.0,
-          "anchor_mean_24h_raw": 4.82,
-          "anchor_last_raw": 3.0,
-          "score_mean_24h_anchor_normalized": 1302.65,
-          "score_last_anchor_normalized": 1166.67,
-          "status": "ok",
-          "error": null,
-          "notes": "Anchor-normalized scores are rough cross-chunk calibration, not official globally comparable Google Trends scores."
+          "score_mean_24h_raw": null,
+          "score_last_raw": null,
+          "anchor_mean_24h_raw": null,
+          "anchor_last_raw": null,
+          "score_mean_24h_anchor_normalized": null,
+          "score_last_anchor_normalized": null,
+          "status": "error",
+          "error": "The request failed: Google returned a response with code 429",
+          "notes": "Chunk-level request failed after retries."
         },
         {
           "source": "google_trends",
           "keyword": "gold price",
           "anchor_keyword": "Federal Reserve",
           "chunk_index": 1,
-          "score_mean_24h_raw": 55.54,
-          "score_last_raw": 20.0,
-          "anchor_mean_24h_raw": 0.42,
-          "anchor_last_raw": 0.0,
-          "score_mean_24h_anchor_normalized": 13153.95,
+          "score_mean_24h_raw": null,
+          "score_last_raw": null,
+          "anchor_mean_24h_raw": null,
+          "anchor_last_raw": null,
+          "score_mean_24h_anchor_normalized": null,
           "score_last_anchor_normalized": null,
-          "status": "ok",
-          "error": null,
-          "notes": "Anchor-normalized scores are rough cross-chunk calibration, not official globally comparable Google Trends scores."
+          "status": "error",
+          "error": "The request failed: Google returned a response with code 429",
+          "notes": "Chunk-level request failed after retries."
         },
         {
           "source": "google_trends",
           "keyword": "recession",
           "anchor_keyword": "Federal Reserve",
           "chunk_index": 1,
-          "score_mean_24h_raw": 5.96,
-          "score_last_raw": 4.0,
-          "anchor_mean_24h_raw": 0.42,
-          "anchor_last_raw": 0.0,
-          "score_mean_24h_anchor_normalized": 1410.53,
+          "score_mean_24h_raw": null,
+          "score_last_raw": null,
+          "anchor_mean_24h_raw": null,
+          "anchor_last_raw": null,
+          "score_mean_24h_anchor_normalized": null,
           "score_last_anchor_normalized": null,
-          "status": "ok",
-          "error": null,
-          "notes": "Anchor-normalized scores are rough cross-chunk calibration, not official globally comparable Google Trends scores."
+          "status": "error",
+          "error": "The request failed: Google returned a response with code 429",
+          "notes": "Chunk-level request failed after retries."
         },
         {
           "source": "google_trends",
           "keyword": "Trump tariffs",
           "anchor_keyword": "Federal Reserve",
           "chunk_index": 1,
-          "score_mean_24h_raw": 0.13,
-          "score_last_raw": 0.0,
-          "anchor_mean_24h_raw": 0.42,
-          "anchor_last_raw": 0.0,
-          "score_mean_24h_anchor_normalized": 31.58,
+          "score_mean_24h_raw": null,
+          "score_last_raw": null,
+          "anchor_mean_24h_raw": null,
+          "anchor_last_raw": null,
+          "score_mean_24h_anchor_normalized": null,
           "score_last_anchor_normalized": null,
-          "status": "ok",
-          "error": null,
-          "notes": "Anchor-normalized scores are rough cross-chunk calibration, not official globally comparable Google Trends scores."
+          "status": "error",
+          "error": "The request failed: Google returned a response with code 429",
+          "notes": "Chunk-level request failed after retries."
         },
         {
           "source": "google_trends",
           "keyword": "interest rate",
           "anchor_keyword": "Federal Reserve",
           "chunk_index": 1,
-          "score_mean_24h_raw": 6.68,
-          "score_last_raw": 5.0,
-          "anchor_mean_24h_raw": 0.42,
-          "anchor_last_raw": 0.0,
-          "score_mean_24h_anchor_normalized": 1582.89,
+          "score_mean_24h_raw": null,
+          "score_last_raw": null,
+          "anchor_mean_24h_raw": null,
+          "anchor_last_raw": null,
+          "score_mean_24h_anchor_normalized": null,
           "score_last_anchor_normalized": null,
-          "status": "ok",
-          "error": null,
-          "notes": "Anchor-normalized scores are rough cross-chunk calibration, not official globally comparable Google Trends scores."
+          "status": "error",
+          "error": "The request failed: Google returned a response with code 429",
+          "notes": "Chunk-level request failed after retries."
         },
         {
           "source": "google_trends",
           "keyword": "inflation",
           "anchor_keyword": "Federal Reserve",
           "chunk_index": 2,
-          "score_mean_24h_raw": 35.41,
-          "score_last_raw": 33.0,
-          "anchor_mean_24h_raw": 3.67,
-          "anchor_last_raw": 2.0,
-          "score_mean_24h_anchor_normalized": 965.61,
-          "score_last_anchor_normalized": 1650.0,
+          "score_mean_24h_raw": 70.01,
+          "score_last_raw": 88.0,
+          "anchor_mean_24h_raw": 6.71,
+          "anchor_last_raw": 10.0,
+          "score_mean_24h_anchor_normalized": 1043.13,
+          "score_last_anchor_normalized": 880.0,
           "status": "ok",
           "error": null,
           "notes": "Anchor-normalized scores are rough cross-chunk calibration, not official globally comparable Google Trends scores."
@@ -790,11 +698,11 @@
           "keyword": "AI regulation",
           "anchor_keyword": "Federal Reserve",
           "chunk_index": 2,
-          "score_mean_24h_raw": 0.08,
+          "score_mean_24h_raw": 0.28,
           "score_last_raw": 0.0,
-          "anchor_mean_24h_raw": 3.67,
-          "anchor_last_raw": 2.0,
-          "score_mean_24h_anchor_normalized": 2.12,
+          "anchor_mean_24h_raw": 6.71,
+          "anchor_last_raw": 10.0,
+          "score_mean_24h_anchor_normalized": 4.22,
           "score_last_anchor_normalized": 0.0,
           "status": "ok",
           "error": null,
@@ -805,11 +713,11 @@
           "keyword": "chip export",
           "anchor_keyword": "Federal Reserve",
           "chunk_index": 2,
-          "score_mean_24h_raw": 0.01,
+          "score_mean_24h_raw": 0.0,
           "score_last_raw": 0.0,
-          "anchor_mean_24h_raw": 3.67,
-          "anchor_last_raw": 2.0,
-          "score_mean_24h_anchor_normalized": 0.3,
+          "anchor_mean_24h_raw": 6.71,
+          "anchor_last_raw": 10.0,
+          "score_mean_24h_anchor_normalized": 0.0,
           "score_last_anchor_normalized": 0.0,
           "status": "ok",
           "error": null,
@@ -820,12 +728,12 @@
           "keyword": "China economy",
           "anchor_keyword": "Federal Reserve",
           "chunk_index": 2,
-          "score_mean_24h_raw": 0.28,
-          "score_last_raw": 0.0,
-          "anchor_mean_24h_raw": 3.67,
-          "anchor_last_raw": 2.0,
-          "score_mean_24h_anchor_normalized": 7.58,
-          "score_last_anchor_normalized": 0.0,
+          "score_mean_24h_raw": 0.77,
+          "score_last_raw": 5.0,
+          "anchor_mean_24h_raw": 6.71,
+          "anchor_last_raw": 10.0,
+          "score_mean_24h_anchor_normalized": 11.42,
+          "score_last_anchor_normalized": 50.0,
           "status": "ok",
           "error": null,
           "notes": "Anchor-normalized scores are rough cross-chunk calibration, not official globally comparable Google Trends scores."
@@ -835,12 +743,12 @@
           "keyword": "China US",
           "anchor_keyword": "Federal Reserve",
           "chunk_index": 3,
-          "score_mean_24h_raw": 29.97,
-          "score_last_raw": 25.0,
-          "anchor_mean_24h_raw": 13.82,
-          "anchor_last_raw": 9.0,
-          "score_mean_24h_anchor_normalized": 216.93,
-          "score_last_anchor_normalized": 277.78,
+          "score_mean_24h_raw": 51.92,
+          "score_last_raw": 72.0,
+          "anchor_mean_24h_raw": 23.87,
+          "anchor_last_raw": 36.0,
+          "score_mean_24h_anchor_normalized": 217.5,
+          "score_last_anchor_normalized": 200.0,
           "status": "ok",
           "error": null,
           "notes": "Anchor-normalized scores are rough cross-chunk calibration, not official globally comparable Google Trends scores."
@@ -850,23 +758,52 @@
           "keyword": "OPEC",
           "anchor_keyword": "Federal Reserve",
           "chunk_index": 3,
-          "score_mean_24h_raw": 22.99,
-          "score_last_raw": 14.0,
-          "anchor_mean_24h_raw": 13.82,
-          "anchor_last_raw": 9.0,
-          "score_mean_24h_anchor_normalized": 166.43,
-          "score_last_anchor_normalized": 155.56,
+          "score_mean_24h_raw": 35.13,
+          "score_last_raw": 29.0,
+          "anchor_mean_24h_raw": 23.87,
+          "anchor_last_raw": 36.0,
+          "score_mean_24h_anchor_normalized": 147.15,
+          "score_last_anchor_normalized": 80.56,
           "status": "ok",
           "error": null,
           "notes": "Anchor-normalized scores are rough cross-chunk calibration, not official globally comparable Google Trends scores."
         }
       ],
-      "errors": []
+      "errors": [
+        {
+          "source": "google_trends",
+          "chunk_index": 0,
+          "chunk": [
+            "Iran war",
+            "Ukraine war",
+            "NATO",
+            "oil price",
+            "Federal Reserve"
+          ],
+          "status": "error",
+          "error_type": "TooManyRequestsError",
+          "message": "The request failed: Google returned a response with code 429"
+        },
+        {
+          "source": "google_trends",
+          "chunk_index": 1,
+          "chunk": [
+            "gold price",
+            "recession",
+            "Trump tariffs",
+            "interest rate",
+            "Federal Reserve"
+          ],
+          "status": "error",
+          "error_type": "TooManyRequestsError",
+          "message": "The request failed: Google returned a response with code 429"
+        }
+      ]
     },
     "wikipedia_pageviews": {
       "status": "ok",
       "meta": {
-        "date": "20261127",
+        "date": "20261128",
         "requested_pages": [
           "Strait_of_Hormuz",
           "Russo-Ukrainian_War",
@@ -882,28 +819,28 @@
         "dynamic_pages": []
       },
       "summary": {
-        "date": "20261127",
+        "date": "20261128",
         "total_rows": 10,
         "top_pages_by_views": [
           {
             "page": "Donald_Trump",
-            "views": 31188
+            "views": 28962
           },
           {
             "page": "NATO",
-            "views": 3612
+            "views": 3288
           },
           {
             "page": "Strait_of_Hormuz",
-            "views": 1712
+            "views": 1590
           },
           {
             "page": "Russo-Ukrainian_War",
-            "views": 1477
+            "views": 1557
           },
           {
             "page": "OPEC",
-            "views": 1465
+            "views": 1381
           }
         ]
       },
@@ -911,80 +848,80 @@
         {
           "source": "wikipedia_pageviews",
           "page": "Strait_of_Hormuz",
-          "date": "20261127",
-          "views": 1712,
+          "date": "20261128",
+          "views": 1590,
           "status": "ok",
           "error": null
         },
         {
           "source": "wikipedia_pageviews",
           "page": "Russo-Ukrainian_War",
-          "date": "20261127",
-          "views": 1477,
+          "date": "20261128",
+          "views": 1557,
           "status": "ok",
           "error": null
         },
         {
           "source": "wikipedia_pageviews",
           "page": "Federal_Reserve",
-          "date": "20261127",
-          "views": 1398,
+          "date": "20261128",
+          "views": 1233,
           "status": "ok",
           "error": null
         },
         {
           "source": "wikipedia_pageviews",
           "page": "Donald_Trump",
-          "date": "20261127",
-          "views": 31188,
+          "date": "20261128",
+          "views": 28962,
           "status": "ok",
           "error": null
         },
         {
           "source": "wikipedia_pageviews",
           "page": "OPEC",
-          "date": "20261127",
-          "views": 1465,
+          "date": "20261128",
+          "views": 1381,
           "status": "ok",
           "error": null
         },
         {
           "source": "wikipedia_pageviews",
           "page": "NATO",
-          "date": "20261127",
-          "views": 3612,
+          "date": "20261128",
+          "views": 3288,
           "status": "ok",
           "error": null
         },
         {
           "source": "wikipedia_pageviews",
           "page": "Artificial_intelligence_regulation",
-          "date": "20261127",
-          "views": 1,
+          "date": "20261128",
+          "views": 6,
           "status": "ok",
           "error": null
         },
         {
           "source": "wikipedia_pageviews",
           "page": "Kevin_Warsh",
-          "date": "20261127",
-          "views": 1010,
+          "date": "20261128",
+          "views": 836,
           "status": "ok",
           "error": null
         },
         {
           "source": "wikipedia_pageviews",
           "page": "China%E2%80%93United_States_trade_war",
-          "date": "20261127",
-          "views": 812,
+          "date": "20261128",
+          "views": 737,
           "status": "ok",
           "error": null
         },
         {
           "source": "wikipedia_pageviews",
           "page": "Semiconductor",
-          "date": "20261127",
-          "views": 1404,
+          "date": "20261128",
+          "views": 1101,
           "status": "ok",
           "error": null
         }
@@ -994,163 +931,49 @@
   },
   "delta_vs_previous_day": {
     "available": true,
-    "previous_date_utc": "2026-11-27",
-    "current_date_utc": "2026-11-28",
+    "previous_date_utc": "2026-11-28",
+    "current_date_utc": "2026-11-29",
     "comparison_type": "previous_snapshot",
     "sources": {
       "polymarket": {
         "comparison_key": "question",
-        "row_count": 19,
+        "row_count": 15,
         "data": [
-          {
-            "question": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
-            "market_type": "binary",
-            "volume_24h_delta": {
-              "current": 1636285.127002,
-              "previous": 1778676.7911790004,
-              "absolute_change": -142391.6642,
-              "pct_change": -8.01,
-              "direction": "down"
-            },
-            "yes_price_delta": {
-              "current": 0.0015,
-              "previous": 0.0025,
-              "absolute_change": -0.001,
-              "pct_change": -40.0,
-              "direction": "down"
-            },
-            "is_new_market_vs_previous": false
-          },
-          {
-            "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
-            "market_type": "binary",
-            "volume_24h_delta": {
-              "current": 481129.24276200007,
-              "previous": 1077413.287362,
-              "absolute_change": -596284.0446,
-              "pct_change": -55.34,
-              "direction": "down"
-            },
-            "yes_price_delta": {
-              "current": 0.0385,
-              "previous": 0.037,
-              "absolute_change": 0.0015,
-              "pct_change": 4.05,
-              "direction": "up"
-            },
-            "is_new_market_vs_previous": false
-          },
-          {
-            "question": "Will JD Vance win the 2028 US Presidential Election?",
-            "market_type": "binary",
-            "volume_24h_delta": {
-              "current": 321625.80429,
-              "previous": null,
-              "absolute_change": null,
-              "pct_change": null,
-              "direction": "unknown"
-            },
-            "yes_price_delta": {
-              "current": 0.095,
-              "previous": null,
-              "absolute_change": null,
-              "pct_change": null,
-              "direction": "unknown"
-            },
-            "is_new_market_vs_previous": true
-          },
-          {
-            "question": "Will Kuomintang (KMT) win the most head of local government elections in the 2026 Taiwan local elections?",
-            "market_type": "binary",
-            "volume_24h_delta": {
-              "current": 279830.362416,
-              "previous": null,
-              "absolute_change": null,
-              "pct_change": null,
-              "direction": "unknown"
-            },
-            "yes_price_delta": {
-              "current": 0.9765,
-              "previous": null,
-              "absolute_change": null,
-              "pct_change": null,
-              "direction": "unknown"
-            },
-            "is_new_market_vs_previous": true
-          },
-          {
-            "question": "Trump out as President before 2027?",
-            "market_type": "binary",
-            "volume_24h_delta": {
-              "current": 279386.4148910001,
-              "previous": null,
-              "absolute_change": null,
-              "pct_change": null,
-              "direction": "unknown"
-            },
-            "yes_price_delta": {
-              "current": 0.017,
-              "previous": null,
-              "absolute_change": null,
-              "pct_change": null,
-              "direction": "unknown"
-            },
-            "is_new_market_vs_previous": true
-          },
           {
             "question": "Will PP win the most seats in the 2026 Spanish general election?",
             "market_type": "binary",
             "volume_24h_delta": {
-              "current": 243148.69194900003,
-              "previous": null,
-              "absolute_change": null,
-              "pct_change": null,
-              "direction": "unknown"
+              "current": 1074154.580394,
+              "previous": 243148.69194900003,
+              "absolute_change": 831005.8884,
+              "pct_change": 341.77,
+              "direction": "up"
             },
             "yes_price_delta": {
-              "current": 0.735,
-              "previous": null,
-              "absolute_change": null,
-              "pct_change": null,
-              "direction": "unknown"
-            },
-            "is_new_market_vs_previous": true
-          },
-          {
-            "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
-            "market_type": "binary",
-            "volume_24h_delta": {
-              "current": 234493.29909700004,
-              "previous": 427327.01747900003,
-              "absolute_change": -192833.7184,
-              "pct_change": -45.13,
-              "direction": "down"
-            },
-            "yes_price_delta": {
-              "current": 0.0185,
-              "previous": 0.0175,
-              "absolute_change": 0.001,
-              "pct_change": 5.71,
+              "current": 0.9995,
+              "previous": 0.735,
+              "absolute_change": 0.2645,
+              "pct_change": 35.99,
               "direction": "up"
             },
             "is_new_market_vs_previous": false
           },
           {
-            "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
+            "question": "Will PSOE win the most seats in the 2026 Spanish general election?",
             "market_type": "binary",
             "volume_24h_delta": {
-              "current": 203543.77012199996,
-              "previous": 329266.93499299994,
-              "absolute_change": -125723.1649,
-              "pct_change": -38.18,
-              "direction": "down"
+              "current": 672626.9823400001,
+              "previous": 164505.276109,
+              "absolute_change": 508121.7062,
+              "pct_change": 308.88,
+              "direction": "up"
             },
             "yes_price_delta": {
-              "current": 0.945,
-              "previous": 0.945,
-              "absolute_change": 0.0,
-              "pct_change": 0.0,
-              "direction": "flat"
+              "current": 0.0005,
+              "previous": 0.265,
+              "absolute_change": -0.2645,
+              "pct_change": -99.81,
+              "direction": "down"
             },
             "is_new_market_vs_previous": false
           },
@@ -1158,10 +981,29 @@
             "question": "Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting?",
             "market_type": "binary",
             "volume_24h_delta": {
-              "current": 189613.049,
-              "previous": 425292.88999999996,
-              "absolute_change": -235679.841,
-              "pct_change": -55.42,
+              "current": 389703.483,
+              "previous": 189613.049,
+              "absolute_change": 200090.434,
+              "pct_change": 105.53,
+              "direction": "up"
+            },
+            "yes_price_delta": {
+              "current": 0.0015,
+              "previous": 0.0015,
+              "absolute_change": 0.0,
+              "pct_change": 0.0,
+              "direction": "flat"
+            },
+            "is_new_market_vs_previous": false
+          },
+          {
+            "question": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
+            "market_type": "binary",
+            "volume_24h_delta": {
+              "current": 283795.139,
+              "previous": 1636285.127002,
+              "absolute_change": -1352489.988,
+              "pct_change": -82.66,
               "direction": "down"
             },
             "yes_price_delta": {
@@ -1174,37 +1016,94 @@
             "is_new_market_vs_previous": false
           },
           {
-            "question": "Will François Hollande win the 2027 French presidential election?",
+            "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
             "market_type": "binary",
             "volume_24h_delta": {
-              "current": 186542.29090499997,
-              "previous": null,
-              "absolute_change": null,
-              "pct_change": null,
-              "direction": "unknown"
+              "current": 212238.73064,
+              "previous": 234493.29909700004,
+              "absolute_change": -22254.5685,
+              "pct_change": -9.49,
+              "direction": "down"
             },
             "yes_price_delta": {
-              "current": 0.078,
-              "previous": null,
-              "absolute_change": null,
-              "pct_change": null,
-              "direction": "unknown"
+              "current": 0.0175,
+              "previous": 0.0185,
+              "absolute_change": -0.001,
+              "pct_change": -5.41,
+              "direction": "down"
             },
-            "is_new_market_vs_previous": true
+            "is_new_market_vs_previous": false
           },
           {
-            "question": "Will PSOE win the most seats in the 2026 Spanish general election?",
+            "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
             "market_type": "binary",
             "volume_24h_delta": {
-              "current": 164505.276109,
-              "previous": 93806.13452300002,
-              "absolute_change": 70699.1416,
-              "pct_change": 75.37,
+              "current": 176073.12030000004,
+              "previous": 481129.24276200007,
+              "absolute_change": -305056.1225,
+              "pct_change": -63.4,
+              "direction": "down"
+            },
+            "yes_price_delta": {
+              "current": 0.035,
+              "previous": 0.0385,
+              "absolute_change": -0.0035,
+              "pct_change": -9.09,
+              "direction": "down"
+            },
+            "is_new_market_vs_previous": false
+          },
+          {
+            "question": "Will David Lisnard win the 2027 French presidential election?",
+            "market_type": "binary",
+            "volume_24h_delta": {
+              "current": 175680.996945,
+              "previous": 147032.963904,
+              "absolute_change": 28648.033,
+              "pct_change": 19.48,
               "direction": "up"
             },
             "yes_price_delta": {
-              "current": 0.265,
-              "previous": 0.265,
+              "current": 0.2155,
+              "previous": 0.2555,
+              "absolute_change": -0.04,
+              "pct_change": -15.66,
+              "direction": "down"
+            },
+            "is_new_market_vs_previous": false
+          },
+          {
+            "question": "Israel x Iran ceasefire continues through November 30?",
+            "market_type": "binary",
+            "volume_24h_delta": {
+              "current": 149662.358235,
+              "previous": 138450.625536,
+              "absolute_change": 11211.7327,
+              "pct_change": 8.1,
+              "direction": "up"
+            },
+            "yes_price_delta": {
+              "current": 0.99,
+              "previous": 0.979,
+              "absolute_change": 0.011,
+              "pct_change": 1.12,
+              "direction": "up"
+            },
+            "is_new_market_vs_previous": false
+          },
+          {
+            "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
+            "market_type": "binary",
+            "volume_24h_delta": {
+              "current": 141021.826834,
+              "previous": 203543.77012199996,
+              "absolute_change": -62521.9433,
+              "pct_change": -30.72,
+              "direction": "down"
+            },
+            "yes_price_delta": {
+              "current": 0.945,
+              "previous": 0.945,
               "absolute_change": 0.0,
               "pct_change": 0.0,
               "direction": "flat"
@@ -1212,17 +1111,17 @@
             "is_new_market_vs_previous": false
           },
           {
-            "question": "Will Bruno Retailleau win the 2027 French presidential election?",
+            "question": "Spain General Election: PP + Vox Majority?",
             "market_type": "binary",
             "volume_24h_delta": {
-              "current": 151878.04,
+              "current": 127620.13427099999,
               "previous": null,
               "absolute_change": null,
               "pct_change": null,
               "direction": "unknown"
             },
             "yes_price_delta": {
-              "current": 0.0045,
+              "current": 0.998,
               "previous": null,
               "absolute_change": null,
               "pct_change": null,
@@ -1231,67 +1130,29 @@
             "is_new_market_vs_previous": true
           },
           {
-            "question": "Will David Lisnard win the 2027 French presidential election?",
+            "question": "Will François Hollande win the 2027 French presidential election?",
             "market_type": "binary",
             "volume_24h_delta": {
-              "current": 147032.963904,
-              "previous": null,
-              "absolute_change": null,
-              "pct_change": null,
-              "direction": "unknown"
-            },
-            "yes_price_delta": {
-              "current": 0.2555,
-              "previous": null,
-              "absolute_change": null,
-              "pct_change": null,
-              "direction": "unknown"
-            },
-            "is_new_market_vs_previous": true
-          },
-          {
-            "question": "Israel x Iran ceasefire continues through November 30?",
-            "market_type": "binary",
-            "volume_24h_delta": {
-              "current": 138450.625536,
-              "previous": 174084.621347,
-              "absolute_change": -35633.9958,
-              "pct_change": -20.47,
+              "current": 117489.69314899998,
+              "previous": 186542.29090499997,
+              "absolute_change": -69052.5978,
+              "pct_change": -37.02,
               "direction": "down"
             },
             "yes_price_delta": {
-              "current": 0.979,
-              "previous": 0.9525,
-              "absolute_change": 0.0265,
-              "pct_change": 2.78,
-              "direction": "up"
+              "current": 0.0615,
+              "previous": 0.078,
+              "absolute_change": -0.0165,
+              "pct_change": -21.15,
+              "direction": "down"
             },
             "is_new_market_vs_previous": false
           },
           {
-            "question": "Will the Democratic Progressive Party (DPP) win the most head of local government elections in the 2026 Taiwan local elections?",
+            "question": "Will Vox win the most seats in the 2026 Spanish general election?",
             "market_type": "binary",
             "volume_24h_delta": {
-              "current": 97100.562683,
-              "previous": null,
-              "absolute_change": null,
-              "pct_change": null,
-              "direction": "unknown"
-            },
-            "yes_price_delta": {
-              "current": 0.013,
-              "previous": null,
-              "absolute_change": null,
-              "pct_change": null,
-              "direction": "unknown"
-            },
-            "is_new_market_vs_previous": true
-          },
-          {
-            "question": "Will Emmanuel Macron win the 2027 French presidential election?",
-            "market_type": "binary",
-            "volume_24h_delta": {
-              "current": 86734.29,
+              "current": 103167.633952,
               "previous": null,
               "absolute_change": null,
               "pct_change": null,
@@ -1307,17 +1168,36 @@
             "is_new_market_vs_previous": true
           },
           {
-            "question": "Will the U.S. invade Iran before 2027?",
+            "question": "Will Bruno Retailleau win the 2027 French presidential election?",
             "market_type": "binary",
             "volume_24h_delta": {
-              "current": 86269.42842000001,
+              "current": 102099.66225,
+              "previous": 151878.04,
+              "absolute_change": -49778.3778,
+              "pct_change": -32.78,
+              "direction": "down"
+            },
+            "yes_price_delta": {
+              "current": 0.004,
+              "previous": 0.0045,
+              "absolute_change": -0.0005,
+              "pct_change": -11.11,
+              "direction": "down"
+            },
+            "is_new_market_vs_previous": false
+          },
+          {
+            "question": "Spain General Election: PP + Vox get 50%+ of Vote?",
+            "market_type": "binary",
+            "volume_24h_delta": {
+              "current": 97350.732722,
               "previous": null,
               "absolute_change": null,
               "pct_change": null,
               "direction": "unknown"
             },
             "yes_price_delta": {
-              "current": 0.055,
+              "current": 0.0065,
               "previous": null,
               "absolute_change": null,
               "pct_change": null,
@@ -1326,36 +1206,17 @@
             "is_new_market_vs_previous": true
           },
           {
-            "question": "Will Gabriel Attal win the 2027 French presidential election?",
+            "question": "Iran leadership change by December 31, 2026?",
             "market_type": "binary",
             "volume_24h_delta": {
-              "current": 79872.648666,
+              "current": 82763.988523,
               "previous": null,
               "absolute_change": null,
               "pct_change": null,
               "direction": "unknown"
             },
             "yes_price_delta": {
-              "current": 0.0035,
-              "previous": null,
-              "absolute_change": null,
-              "pct_change": null,
-              "direction": "unknown"
-            },
-            "is_new_market_vs_previous": true
-          },
-          {
-            "question": "Will Chiang Wan-an win the 2026 Taipei Mayoral Election by between 4% and 8%?",
-            "market_type": "binary",
-            "volume_24h_delta": {
-              "current": 77140.21591,
-              "previous": null,
-              "absolute_change": null,
-              "pct_change": null,
-              "direction": "unknown"
-            },
-            "yes_price_delta": {
-              "current": 0.0045,
+              "current": 0.045,
               "previous": null,
               "absolute_change": null,
               "pct_change": null,
@@ -1367,59 +1228,59 @@
         "summary": {
           "top_volume_risers": [
             {
+              "question": "Will PP win the most seats in the 2026 Spanish general election?",
+              "absolute_change": 831005.8884,
+              "pct_change": 341.77
+            },
+            {
               "question": "Will PSOE win the most seats in the 2026 Spanish general election?",
-              "absolute_change": 70699.1416,
-              "pct_change": 75.37
+              "absolute_change": 508121.7062,
+              "pct_change": 308.88
+            },
+            {
+              "question": "Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting?",
+              "absolute_change": 200090.434,
+              "pct_change": 105.53
+            },
+            {
+              "question": "Will David Lisnard win the 2027 French presidential election?",
+              "absolute_change": 28648.033,
+              "pct_change": 19.48
             },
             {
               "question": "Israel x Iran ceasefire continues through November 30?",
-              "absolute_change": -35633.9958,
-              "pct_change": -20.47
-            },
-            {
-              "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
-              "absolute_change": -125723.1649,
-              "pct_change": -38.18
-            },
-            {
-              "question": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
-              "absolute_change": -142391.6642,
-              "pct_change": -8.01
-            },
-            {
-              "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
-              "absolute_change": -192833.7184,
-              "pct_change": -45.13
+              "absolute_change": 11211.7327,
+              "pct_change": 8.1
             }
           ],
           "top_volume_fallers": [
             {
-              "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
-              "absolute_change": -596284.0446,
-              "pct_change": -55.34
-            },
-            {
-              "question": "Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting?",
-              "absolute_change": -235679.841,
-              "pct_change": -55.42
-            },
-            {
-              "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
-              "absolute_change": -192833.7184,
-              "pct_change": -45.13
-            },
-            {
               "question": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
-              "absolute_change": -142391.6642,
-              "pct_change": -8.01
+              "absolute_change": -1352489.988,
+              "pct_change": -82.66
+            },
+            {
+              "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
+              "absolute_change": -305056.1225,
+              "pct_change": -63.4
+            },
+            {
+              "question": "Will François Hollande win the 2027 French presidential election?",
+              "absolute_change": -69052.5978,
+              "pct_change": -37.02
             },
             {
               "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
-              "absolute_change": -125723.1649,
-              "pct_change": -38.18
+              "absolute_change": -62521.9433,
+              "pct_change": -30.72
+            },
+            {
+              "question": "Will Bruno Retailleau win the 2027 French presidential election?",
+              "absolute_change": -49778.3778,
+              "pct_change": -32.78
             }
           ],
-          "new_markets_vs_previous": 12
+          "new_markets_vs_previous": 4
         }
       },
       "google_trends": {
@@ -1429,83 +1290,83 @@
           {
             "keyword": "Iran war",
             "mean_anchor_normalized_delta": {
-              "current": 662.86,
-              "previous": 680.43,
-              "absolute_change": -17.57,
-              "pct_change": -2.58,
-              "direction": "down"
+              "current": null,
+              "previous": 662.86,
+              "absolute_change": null,
+              "pct_change": null,
+              "direction": "unknown"
             },
             "last_anchor_normalized_delta": {
-              "current": 1166.67,
-              "previous": 520.0,
-              "absolute_change": 646.67,
-              "pct_change": 124.36,
-              "direction": "up"
+              "current": null,
+              "previous": 1166.67,
+              "absolute_change": null,
+              "pct_change": null,
+              "direction": "unknown"
             },
             "is_new_keyword_vs_previous": false
           },
           {
             "keyword": "Ukraine war",
             "mean_anchor_normalized_delta": {
-              "current": 518.8,
-              "previous": 492.48,
-              "absolute_change": 26.32,
-              "pct_change": 5.34,
-              "direction": "up"
+              "current": null,
+              "previous": 518.8,
+              "absolute_change": null,
+              "pct_change": null,
+              "direction": "unknown"
             },
             "last_anchor_normalized_delta": {
-              "current": 1033.33,
-              "previous": 500.0,
-              "absolute_change": 533.33,
-              "pct_change": 106.67,
-              "direction": "up"
+              "current": null,
+              "previous": 1033.33,
+              "absolute_change": null,
+              "pct_change": null,
+              "direction": "unknown"
             },
             "is_new_keyword_vs_previous": false
           },
           {
             "keyword": "NATO",
             "mean_anchor_normalized_delta": {
-              "current": 1146.14,
-              "previous": 1209.5,
-              "absolute_change": -63.36,
-              "pct_change": -5.24,
-              "direction": "down"
+              "current": null,
+              "previous": 1146.14,
+              "absolute_change": null,
+              "pct_change": null,
+              "direction": "unknown"
             },
             "last_anchor_normalized_delta": {
-              "current": 2100.0,
-              "previous": 1120.0,
-              "absolute_change": 980.0,
-              "pct_change": 87.5,
-              "direction": "up"
+              "current": null,
+              "previous": 2100.0,
+              "absolute_change": null,
+              "pct_change": null,
+              "direction": "unknown"
             },
             "is_new_keyword_vs_previous": false
           },
           {
             "keyword": "oil price",
             "mean_anchor_normalized_delta": {
-              "current": 1302.65,
-              "previous": 1711.06,
-              "absolute_change": -408.41,
-              "pct_change": -23.87,
-              "direction": "down"
+              "current": null,
+              "previous": 1302.65,
+              "absolute_change": null,
+              "pct_change": null,
+              "direction": "unknown"
             },
             "last_anchor_normalized_delta": {
-              "current": 1166.67,
-              "previous": 940.0,
-              "absolute_change": 226.67,
-              "pct_change": 24.11,
-              "direction": "up"
+              "current": null,
+              "previous": 1166.67,
+              "absolute_change": null,
+              "pct_change": null,
+              "direction": "unknown"
             },
             "is_new_keyword_vs_previous": false
           },
           {
             "keyword": "gold price",
             "mean_anchor_normalized_delta": {
-              "current": 13153.95,
-              "previous": 18889.8,
-              "absolute_change": -5735.85,
-              "pct_change": -30.36,
-              "direction": "down"
+              "current": null,
+              "previous": 13153.95,
+              "absolute_change": null,
+              "pct_change": null,
+              "direction": "unknown"
             },
             "last_anchor_normalized_delta": {
               "current": null,
@@ -1519,11 +1380,11 @@
           {
             "keyword": "recession",
             "mean_anchor_normalized_delta": {
-              "current": 1410.53,
-              "previous": 1253.06,
-              "absolute_change": 157.47,
-              "pct_change": 12.57,
-              "direction": "up"
+              "current": null,
+              "previous": 1410.53,
+              "absolute_change": null,
+              "pct_change": null,
+              "direction": "unknown"
             },
             "last_anchor_normalized_delta": {
               "current": null,
@@ -1537,11 +1398,11 @@
           {
             "keyword": "Trump tariffs",
             "mean_anchor_normalized_delta": {
-              "current": 31.58,
-              "previous": 28.57,
-              "absolute_change": 3.01,
-              "pct_change": 10.54,
-              "direction": "up"
+              "current": null,
+              "previous": 31.58,
+              "absolute_change": null,
+              "pct_change": null,
+              "direction": "unknown"
             },
             "last_anchor_normalized_delta": {
               "current": null,
@@ -1555,11 +1416,11 @@
           {
             "keyword": "interest rate",
             "mean_anchor_normalized_delta": {
-              "current": 1582.89,
-              "previous": 2097.96,
-              "absolute_change": -515.07,
-              "pct_change": -24.55,
-              "direction": "down"
+              "current": null,
+              "previous": 1582.89,
+              "absolute_change": null,
+              "pct_change": null,
+              "direction": "unknown"
             },
             "last_anchor_normalized_delta": {
               "current": null,
@@ -1573,28 +1434,28 @@
           {
             "keyword": "inflation",
             "mean_anchor_normalized_delta": {
-              "current": 965.61,
-              "previous": 1079.13,
-              "absolute_change": -113.52,
-              "pct_change": -10.52,
-              "direction": "down"
+              "current": 1043.13,
+              "previous": 965.61,
+              "absolute_change": 77.52,
+              "pct_change": 8.03,
+              "direction": "up"
             },
             "last_anchor_normalized_delta": {
-              "current": 1650.0,
-              "previous": 880.0,
-              "absolute_change": 770.0,
-              "pct_change": 87.5,
-              "direction": "up"
+              "current": 880.0,
+              "previous": 1650.0,
+              "absolute_change": -770.0,
+              "pct_change": -46.67,
+              "direction": "down"
             },
             "is_new_keyword_vs_previous": false
           },
           {
             "keyword": "AI regulation",
             "mean_anchor_normalized_delta": {
-              "current": 2.12,
-              "previous": 2.03,
-              "absolute_change": 0.09,
-              "pct_change": 4.43,
+              "current": 4.22,
+              "previous": 2.12,
+              "absolute_change": 2.1,
+              "pct_change": 99.06,
               "direction": "up"
             },
             "last_anchor_normalized_delta": {
@@ -1609,11 +1470,11 @@
           {
             "keyword": "chip export",
             "mean_anchor_normalized_delta": {
-              "current": 0.3,
-              "previous": 0.27,
-              "absolute_change": 0.03,
-              "pct_change": 11.11,
-              "direction": "up"
+              "current": 0.0,
+              "previous": 0.3,
+              "absolute_change": -0.3,
+              "pct_change": -100.0,
+              "direction": "down"
             },
             "last_anchor_normalized_delta": {
               "current": 0.0,
@@ -1627,53 +1488,53 @@
           {
             "keyword": "China economy",
             "mean_anchor_normalized_delta": {
-              "current": 7.58,
-              "previous": 10.98,
-              "absolute_change": -3.4,
-              "pct_change": -30.97,
-              "direction": "down"
+              "current": 11.42,
+              "previous": 7.58,
+              "absolute_change": 3.84,
+              "pct_change": 50.66,
+              "direction": "up"
             },
             "last_anchor_normalized_delta": {
-              "current": 0.0,
-              "previous": 60.0,
-              "absolute_change": -60.0,
-              "pct_change": -100.0,
-              "direction": "down"
+              "current": 50.0,
+              "previous": 0.0,
+              "absolute_change": 50.0,
+              "pct_change": null,
+              "direction": "up"
             },
             "is_new_keyword_vs_previous": false
           },
           {
             "keyword": "China US",
             "mean_anchor_normalized_delta": {
-              "current": 216.93,
-              "previous": 227.22,
-              "absolute_change": -10.29,
-              "pct_change": -4.53,
-              "direction": "down"
+              "current": 217.5,
+              "previous": 216.93,
+              "absolute_change": 0.57,
+              "pct_change": 0.26,
+              "direction": "up"
             },
             "last_anchor_normalized_delta": {
-              "current": 277.78,
-              "previous": 229.41,
-              "absolute_change": 48.37,
-              "pct_change": 21.08,
-              "direction": "up"
+              "current": 200.0,
+              "previous": 277.78,
+              "absolute_change": -77.78,
+              "pct_change": -28.0,
+              "direction": "down"
             },
             "is_new_keyword_vs_previous": false
           },
           {
             "keyword": "OPEC",
             "mean_anchor_normalized_delta": {
-              "current": 166.43,
-              "previous": 99.59,
-              "absolute_change": 66.84,
-              "pct_change": 67.12,
-              "direction": "up"
+              "current": 147.15,
+              "previous": 166.43,
+              "absolute_change": -19.28,
+              "pct_change": -11.58,
+              "direction": "down"
             },
             "last_anchor_normalized_delta": {
-              "current": 155.56,
-              "previous": 182.35,
-              "absolute_change": -26.79,
-              "pct_change": -14.69,
+              "current": 80.56,
+              "previous": 155.56,
+              "absolute_change": -75.0,
+              "pct_change": -48.21,
               "direction": "down"
             },
             "is_new_keyword_vs_previous": false
@@ -1682,56 +1543,56 @@
         "summary": {
           "top_risers": [
             {
-              "keyword": "recession",
-              "absolute_change": 157.47,
-              "pct_change": 12.57
+              "keyword": "inflation",
+              "absolute_change": 77.52,
+              "pct_change": 8.03
             },
             {
-              "keyword": "OPEC",
-              "absolute_change": 66.84,
-              "pct_change": 67.12
-            },
-            {
-              "keyword": "Ukraine war",
-              "absolute_change": 26.32,
-              "pct_change": 5.34
-            },
-            {
-              "keyword": "Trump tariffs",
-              "absolute_change": 3.01,
-              "pct_change": 10.54
+              "keyword": "China economy",
+              "absolute_change": 3.84,
+              "pct_change": 50.66
             },
             {
               "keyword": "AI regulation",
-              "absolute_change": 0.09,
-              "pct_change": 4.43
+              "absolute_change": 2.1,
+              "pct_change": 99.06
+            },
+            {
+              "keyword": "China US",
+              "absolute_change": 0.57,
+              "pct_change": 0.26
+            },
+            {
+              "keyword": "chip export",
+              "absolute_change": -0.3,
+              "pct_change": -100.0
             }
           ],
           "top_fallers": [
             {
-              "keyword": "gold price",
-              "absolute_change": -5735.85,
-              "pct_change": -30.36
+              "keyword": "OPEC",
+              "absolute_change": -19.28,
+              "pct_change": -11.58
             },
             {
-              "keyword": "interest rate",
-              "absolute_change": -515.07,
-              "pct_change": -24.55
+              "keyword": "chip export",
+              "absolute_change": -0.3,
+              "pct_change": -100.0
             },
             {
-              "keyword": "oil price",
-              "absolute_change": -408.41,
-              "pct_change": -23.87
+              "keyword": "China US",
+              "absolute_change": 0.57,
+              "pct_change": 0.26
             },
             {
-              "keyword": "inflation",
-              "absolute_change": -113.52,
-              "pct_change": -10.52
+              "keyword": "AI regulation",
+              "absolute_change": 2.1,
+              "pct_change": 99.06
             },
             {
-              "keyword": "NATO",
-              "absolute_change": -63.36,
-              "pct_change": -5.24
+              "keyword": "China economy",
+              "absolute_change": 3.84,
+              "pct_change": 50.66
             }
           ],
           "new_keywords_vs_previous": 0
@@ -1744,10 +1605,10 @@
           {
             "page": "Strait_of_Hormuz",
             "views_delta": {
-              "current": 1712,
-              "previous": 2103,
-              "absolute_change": -391,
-              "pct_change": -18.59,
+              "current": 1590,
+              "previous": 1712,
+              "absolute_change": -122,
+              "pct_change": -7.13,
               "direction": "down"
             },
             "is_new_page_vs_previous": false
@@ -1755,21 +1616,21 @@
           {
             "page": "Russo-Ukrainian_War",
             "views_delta": {
-              "current": 1477,
-              "previous": 1599,
-              "absolute_change": -122,
-              "pct_change": -7.63,
-              "direction": "down"
+              "current": 1557,
+              "previous": 1477,
+              "absolute_change": 80,
+              "pct_change": 5.42,
+              "direction": "up"
             },
             "is_new_page_vs_previous": false
           },
           {
             "page": "Federal_Reserve",
             "views_delta": {
-              "current": 1398,
-              "previous": 1404,
-              "absolute_change": -6,
-              "pct_change": -0.43,
+              "current": 1233,
+              "previous": 1398,
+              "absolute_change": -165,
+              "pct_change": -11.8,
               "direction": "down"
             },
             "is_new_page_vs_previous": false
@@ -1777,10 +1638,10 @@
           {
             "page": "Donald_Trump",
             "views_delta": {
-              "current": 31188,
-              "previous": 31560,
-              "absolute_change": -372,
-              "pct_change": -1.18,
+              "current": 28962,
+              "previous": 31188,
+              "absolute_change": -2226,
+              "pct_change": -7.14,
               "direction": "down"
             },
             "is_new_page_vs_previous": false
@@ -1788,21 +1649,21 @@
           {
             "page": "OPEC",
             "views_delta": {
-              "current": 1465,
-              "previous": 1076,
-              "absolute_change": 389,
-              "pct_change": 36.15,
-              "direction": "up"
+              "current": 1381,
+              "previous": 1465,
+              "absolute_change": -84,
+              "pct_change": -5.73,
+              "direction": "down"
             },
             "is_new_page_vs_previous": false
           },
           {
             "page": "NATO",
             "views_delta": {
-              "current": 3612,
-              "previous": 3699,
-              "absolute_change": -87,
-              "pct_change": -2.35,
+              "current": 3288,
+              "previous": 3612,
+              "absolute_change": -324,
+              "pct_change": -8.97,
               "direction": "down"
             },
             "is_new_page_vs_previous": false
@@ -1810,21 +1671,21 @@
           {
             "page": "Artificial_intelligence_regulation",
             "views_delta": {
-              "current": 1,
-              "previous": 8,
-              "absolute_change": -7,
-              "pct_change": -87.5,
-              "direction": "down"
+              "current": 6,
+              "previous": 1,
+              "absolute_change": 5,
+              "pct_change": 500.0,
+              "direction": "up"
             },
             "is_new_page_vs_previous": false
           },
           {
             "page": "Kevin_Warsh",
             "views_delta": {
-              "current": 1010,
-              "previous": 1133,
-              "absolute_change": -123,
-              "pct_change": -10.86,
+              "current": 836,
+              "previous": 1010,
+              "absolute_change": -174,
+              "pct_change": -17.23,
               "direction": "down"
             },
             "is_new_page_vs_previous": false
@@ -1832,10 +1693,10 @@
           {
             "page": "China%E2%80%93United_States_trade_war",
             "views_delta": {
-              "current": 812,
-              "previous": 847,
-              "absolute_change": -35,
-              "pct_change": -4.13,
+              "current": 737,
+              "previous": 812,
+              "absolute_change": -75,
+              "pct_change": -9.24,
               "direction": "down"
             },
             "is_new_page_vs_previous": false
@@ -1843,10 +1704,10 @@
           {
             "page": "Semiconductor",
             "views_delta": {
-              "current": 1404,
-              "previous": 1466,
-              "absolute_change": -62,
-              "pct_change": -4.23,
+              "current": 1101,
+              "previous": 1404,
+              "absolute_change": -303,
+              "pct_change": -21.58,
               "direction": "down"
             },
             "is_new_page_vs_previous": false
@@ -1855,56 +1716,56 @@
         "summary": {
           "top_risers": [
             {
-              "page": "OPEC",
-              "absolute_change": 389,
-              "pct_change": 36.15
-            },
-            {
-              "page": "Federal_Reserve",
-              "absolute_change": -6,
-              "pct_change": -0.43
+              "page": "Russo-Ukrainian_War",
+              "absolute_change": 80,
+              "pct_change": 5.42
             },
             {
               "page": "Artificial_intelligence_regulation",
-              "absolute_change": -7,
-              "pct_change": -87.5
+              "absolute_change": 5,
+              "pct_change": 500.0
             },
             {
               "page": "China%E2%80%93United_States_trade_war",
-              "absolute_change": -35,
-              "pct_change": -4.13
+              "absolute_change": -75,
+              "pct_change": -9.24
             },
             {
-              "page": "Semiconductor",
-              "absolute_change": -62,
-              "pct_change": -4.23
+              "page": "OPEC",
+              "absolute_change": -84,
+              "pct_change": -5.73
+            },
+            {
+              "page": "Strait_of_Hormuz",
+              "absolute_change": -122,
+              "pct_change": -7.13
             }
           ],
           "top_fallers": [
             {
-              "page": "Strait_of_Hormuz",
-              "absolute_change": -391,
-              "pct_change": -18.59
-            },
-            {
               "page": "Donald_Trump",
-              "absolute_change": -372,
-              "pct_change": -1.18
-            },
-            {
-              "page": "Kevin_Warsh",
-              "absolute_change": -123,
-              "pct_change": -10.86
-            },
-            {
-              "page": "Russo-Ukrainian_War",
-              "absolute_change": -122,
-              "pct_change": -7.63
+              "absolute_change": -2226,
+              "pct_change": -7.14
             },
             {
               "page": "NATO",
-              "absolute_change": -87,
-              "pct_change": -2.35
+              "absolute_change": -324,
+              "pct_change": -8.97
+            },
+            {
+              "page": "Semiconductor",
+              "absolute_change": -303,
+              "pct_change": -21.58
+            },
+            {
+              "page": "Kevin_Warsh",
+              "absolute_change": -174,
+              "pct_change": -17.23
+            },
+            {
+              "page": "Federal_Reserve",
+              "absolute_change": -165,
+              "pct_change": -11.8
             }
           ],
           "new_pages_vs_previous": 0
@@ -1922,101 +1783,101 @@
   "summary": {
     "top_polymarket_questions": [
       {
-        "question": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
-        "volume_24h": 1636285.127002,
+        "question": "Will PP win the most seats in the 2026 Spanish general election?",
+        "volume_24h": 1074154.580394,
+        "yes_price": 0.9995,
+        "market_type": "binary"
+      },
+      {
+        "question": "Will PSOE win the most seats in the 2026 Spanish general election?",
+        "volume_24h": 672626.9823400001,
+        "yes_price": 0.0005,
+        "market_type": "binary"
+      },
+      {
+        "question": "Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting?",
+        "volume_24h": 389703.483,
         "yes_price": 0.0015,
-        "market_type": "binary"
-      },
-      {
-        "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
-        "volume_24h": 481129.24276200007,
-        "yes_price": 0.0385,
-        "market_type": "binary"
-      },
-      {
-        "question": "Will JD Vance win the 2028 US Presidential Election?",
-        "volume_24h": 321625.80429,
-        "yes_price": 0.095,
         "market_type": "binary"
       }
     ],
     "top_filtered_noise_candidates": [
       {
-        "question": "Will Real Madrid CF win on 2026-11-28?",
-        "volume_24h": 2036370.1148040004,
-        "yes_price": 0.0005,
-        "market_type": "binary",
+        "question": "Dota 2: Team Liquid vs Team Yandex (BO5) - BLAST Slam Playoffs",
+        "volume_24h": 4002405.9270099998,
+        "yes_price": null,
+        "market_type": "non_binary",
         "reason": "expired"
       },
       {
-        "question": "Will Deportivo Alavés win on 2026-11-28?",
-        "volume_24h": 851196.909612,
-        "yes_price": 0.9995,
+        "question": "Will Pedro Sánchez be the next Prime Minister of Spain?",
+        "volume_24h": 1666999.914826,
+        "yes_price": 0.0025,
         "market_type": "binary",
-        "reason": "expired"
+        "reason": "low_public_impact_or_unclear_relevance"
       },
       {
-        "question": "Will Lille OSC win on 2026-11-28?",
-        "volume_24h": 692763.481528,
-        "yes_price": 0.0005,
-        "market_type": "binary",
+        "question": "Lakers vs. Grizzlies",
+        "volume_24h": 1297230.494464,
+        "yes_price": null,
+        "market_type": "non_binary",
         "reason": "expired"
       }
     ],
     "top_google_trends_keywords": [
       {
-        "keyword": "gold price",
-        "score_mean_24h_anchor_normalized": 13153.95,
-        "score_last_anchor_normalized": null
+        "keyword": "inflation",
+        "score_mean_24h_anchor_normalized": 1043.13,
+        "score_last_anchor_normalized": 880.0
       },
       {
-        "keyword": "interest rate",
-        "score_mean_24h_anchor_normalized": 1582.89,
-        "score_last_anchor_normalized": null
+        "keyword": "China US",
+        "score_mean_24h_anchor_normalized": 217.5,
+        "score_last_anchor_normalized": 200.0
       },
       {
-        "keyword": "recession",
-        "score_mean_24h_anchor_normalized": 1410.53,
-        "score_last_anchor_normalized": null
+        "keyword": "OPEC",
+        "score_mean_24h_anchor_normalized": 147.15,
+        "score_last_anchor_normalized": 80.56
       },
       {
-        "keyword": "oil price",
-        "score_mean_24h_anchor_normalized": 1302.65,
-        "score_last_anchor_normalized": 1166.67
+        "keyword": "China economy",
+        "score_mean_24h_anchor_normalized": 11.42,
+        "score_last_anchor_normalized": 50.0
       },
       {
-        "keyword": "NATO",
-        "score_mean_24h_anchor_normalized": 1146.14,
-        "score_last_anchor_normalized": 2100.0
+        "keyword": "AI regulation",
+        "score_mean_24h_anchor_normalized": 4.22,
+        "score_last_anchor_normalized": 0.0
       }
     ],
     "top_wikipedia_pages": [
       {
         "page": "Donald_Trump",
-        "views": 31188
+        "views": 28962
       },
       {
         "page": "NATO",
-        "views": 3612
+        "views": 3288
       },
       {
         "page": "Strait_of_Hormuz",
-        "views": 1712
+        "views": 1590
       },
       {
         "page": "Russo-Ukrainian_War",
-        "views": 1477
+        "views": 1557
       },
       {
         "page": "OPEC",
-        "views": 1465
+        "views": 1381
       }
     ],
     "recurring_entities_across_sources": [
       "AI",
+      "China",
       "NATO",
       "OPEC",
-      "Oil",
       "Trump"
     ],
     "signal_strength_by_source": {
@@ -2025,15 +1886,15 @@
       "wikipedia_pageviews": "strong"
     },
     "narrative_hints": [
-      "Energy / oil-related attention is present.",
       "Trump-related political / tariff attention is present.",
       "Geopolitical / security attention is present.",
-      "AI / regulation / chip attention is present."
+      "AI / regulation / chip attention is present.",
+      "China / US-China attention is present."
     ],
     "momentum_hints": [
-      "Google Trends risers: recession (+157.47), OPEC (+66.84), Ukraine war (+26.32)",
-      "Wikipedia risers: OPEC (+389), Federal_Reserve (-6), Artificial_intelligence_regulation (-7)",
-      "Polymarket volume risers: Will PSOE win the most seats in the 2026 Spanish general election? (+70699.1416), Israel x Iran ceasefire continues through November 30? (-35633.9958), Will the Fed increase interest rates by 25 bps after the December 2026 meeting? (-125723.1649)"
+      "Google Trends risers: inflation (+77.52), China economy (+3.84), AI regulation (+2.1)",
+      "Wikipedia risers: Russo-Ukrainian_War (+80), Artificial_intelligence_regulation (+5), China%E2%80%93United_States_trade_war (-75)",
+      "Polymarket volume risers: Will PP win the most seats in the 2026 Spanish general election? (+831005.8884), Will PSOE win the most seats in the 2026 Spanish general election? (+508121.7062), Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting? (+200090.434)"
     ],
     "prompt_ready_notes": [
       "Use recurring_entities_across_sources to identify themes confirmed by multiple datasets.",
