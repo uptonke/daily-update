@@ -1,0 +1,410 @@
+{
+  "schema_version": "1.2.0",
+  "date_utc": "2026-12-04",
+  "generated_at_utc": "2026-12-04T22:01:29Z",
+  "source_health": {
+    "polymarket": {
+      "status": "ok",
+      "row_count": 22,
+      "ok_count": 22,
+      "empty_count": 0,
+      "error_count": 0
+    },
+    "google_trends": {
+      "status": "partial",
+      "row_count": 14,
+      "ok_count": 6,
+      "empty_count": 0,
+      "error_count": 10
+    },
+    "wikipedia_pageviews": {
+      "status": "ok",
+      "row_count": 10,
+      "ok_count": 10,
+      "empty_count": 0,
+      "error_count": 0
+    }
+  },
+  "summary": {
+    "top_polymarket_questions": [
+      {
+        "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
+        "volume_24h": 2821713.102110999,
+        "yes_price": 0.0155,
+        "market_type": "binary"
+      },
+      {
+        "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
+        "volume_24h": 1804626.7347569999,
+        "yes_price": 0.9655,
+        "market_type": "binary"
+      },
+      {
+        "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
+        "volume_24h": 1751078.0769220004,
+        "yes_price": 0.018,
+        "market_type": "binary"
+      }
+    ],
+    "top_filtered_noise_candidates": [
+      {
+        "question": "Dota 2: Team Liquid vs OG (BO3) - DreamLeague Group Stage",
+        "volume_24h": 1716205.1615690002,
+        "yes_price": null,
+        "market_type": "non_binary",
+        "reason": "expired"
+      },
+      {
+        "question": "Dota 2: Team Yandex vs PARIVISION - Game 1 Winner",
+        "volume_24h": 1112942.721751,
+        "yes_price": null,
+        "market_type": "non_binary",
+        "reason": "sports_or_match_noise"
+      },
+      {
+        "question": "Dota 2: Team Tidebound vs Froglings (BO3) - DreamLeague Group Stage",
+        "volume_24h": 775666.3679540004,
+        "yes_price": null,
+        "market_type": "non_binary",
+        "reason": "sports_or_match_noise"
+      }
+    ],
+    "top_google_trends_keywords": [
+      {
+        "keyword": "NATO",
+        "score_mean_24h_anchor_normalized": 787.15,
+        "score_last_anchor_normalized": 733.33
+      },
+      {
+        "keyword": "oil price",
+        "score_mean_24h_anchor_normalized": 551.21,
+        "score_last_anchor_normalized": 433.33
+      },
+      {
+        "keyword": "Iran war",
+        "score_mean_24h_anchor_normalized": 227.31,
+        "score_last_anchor_normalized": 266.67
+      },
+      {
+        "keyword": "Ukraine war",
+        "score_mean_24h_anchor_normalized": 181.31,
+        "score_last_anchor_normalized": 250.0
+      },
+      {
+        "keyword": "China US",
+        "score_mean_24h_anchor_normalized": 110.72,
+        "score_last_anchor_normalized": 180.0
+      }
+    ],
+    "top_wikipedia_pages": [
+      {
+        "page": "Donald_Trump",
+        "views": 38320
+      },
+      {
+        "page": "NATO",
+        "views": 4820
+      },
+      {
+        "page": "Strait_of_Hormuz",
+        "views": 2069
+      },
+      {
+        "page": "Russo-Ukrainian_War",
+        "views": 1762
+      },
+      {
+        "page": "Federal_Reserve",
+        "views": 1652
+      }
+    ],
+    "recurring_entities_across_sources": [
+      "AI",
+      "China",
+      "Iran",
+      "NATO",
+      "Oil",
+      "Trump",
+      "Ukraine"
+    ],
+    "signal_strength_by_source": {
+      "polymarket": "strong",
+      "google_trends": "strong",
+      "wikipedia_pageviews": "strong"
+    },
+    "narrative_hints": [
+      "Energy / oil-related attention is present.",
+      "Trump-related political / tariff attention is present.",
+      "Geopolitical / security attention is present.",
+      "AI / regulation / chip attention is present.",
+      "China / US-China attention is present.",
+      "Iran-related geopolitical attention is present."
+    ],
+    "momentum_hints": [
+      "Google Trends risers: NATO (-19.15), Ukraine war (-36.44), Iran war (-75.62)",
+      "Wikipedia risers: Donald_Trump (+1584), Russo-Ukrainian_War (+80), Semiconductor (+15)",
+      "Polymarket volume risers: Will there be no change in Fed interest rates after the December 2026 meeting? (+1265110.495), Will the Fed increase interest rates by 25 bps after the December 2026 meeting? (+1021093.8925), Will the Fed increase interest rates by 50+ bps after the December 2026 meeting? (+861087.3604)"
+    ],
+    "prompt_ready_notes": [
+      "Use recurring_entities_across_sources to identify themes confirmed by multiple datasets.",
+      "Treat Google Trends anchor-normalized values as rough cross-chunk calibration, not exact absolute ranking.",
+      "Prefer entities that appear across at least 2 sources when writing the final sentiment brief.",
+      "Use delta_vs_previous_day to identify rising vs cooling attention.",
+      "If source health is partial or weak, explicitly say evidence is limited.",
+      "Use top_filtered_noise_candidates only for optional appendix / noise radar, not for the core macro radar."
+    ]
+  },
+  "top_signals": {
+    "polymarket": [
+      {
+        "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
+        "volume_24h": 2821713.102110999,
+        "yes_price": 0.0155,
+        "market_type": "binary"
+      },
+      {
+        "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
+        "volume_24h": 1804626.7347569999,
+        "yes_price": 0.9655,
+        "market_type": "binary"
+      },
+      {
+        "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
+        "volume_24h": 1751078.0769220004,
+        "yes_price": 0.018,
+        "market_type": "binary"
+      },
+      {
+        "question": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
+        "volume_24h": 1568000.4540000001,
+        "yes_price": 0.0015,
+        "market_type": "binary"
+      },
+      {
+        "question": "Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting?",
+        "volume_24h": 368943.19,
+        "yes_price": 0.0005,
+        "market_type": "binary"
+      }
+    ],
+    "google_trends": [
+      {
+        "keyword": "NATO",
+        "score_mean_24h_anchor_normalized": 787.15,
+        "score_last_anchor_normalized": 733.33
+      },
+      {
+        "keyword": "oil price",
+        "score_mean_24h_anchor_normalized": 551.21,
+        "score_last_anchor_normalized": 433.33
+      },
+      {
+        "keyword": "Iran war",
+        "score_mean_24h_anchor_normalized": 227.31,
+        "score_last_anchor_normalized": 266.67
+      },
+      {
+        "keyword": "Ukraine war",
+        "score_mean_24h_anchor_normalized": 181.31,
+        "score_last_anchor_normalized": 250.0
+      },
+      {
+        "keyword": "China US",
+        "score_mean_24h_anchor_normalized": 110.72,
+        "score_last_anchor_normalized": 180.0
+      }
+    ],
+    "wikipedia_pageviews": [
+      {
+        "page": "Donald_Trump",
+        "views": 38320
+      },
+      {
+        "page": "NATO",
+        "views": 4820
+      },
+      {
+        "page": "Strait_of_Hormuz",
+        "views": 2069
+      },
+      {
+        "page": "Russo-Ukrainian_War",
+        "views": 1762
+      },
+      {
+        "page": "Federal_Reserve",
+        "views": 1652
+      }
+    ]
+  },
+  "delta_summary": {
+    "notes": [
+      "Comparison is against the previously committed output file in the repo.",
+      "If the workflow is re-run on the same UTC date, comparison_type may be same_day_rerun instead of true previous-day.",
+      "Use rise/fall signals as relative momentum indicators, not as causal proof."
+    ]
+  },
+  "delta_top_signals": {
+    "polymarket": {
+      "top_volume_risers": [
+        {
+          "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
+          "absolute_change": 1265110.495,
+          "pct_change": 81.27
+        },
+        {
+          "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
+          "absolute_change": 1021093.8925,
+          "pct_change": 130.32
+        },
+        {
+          "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
+          "absolute_change": 861087.3604,
+          "pct_change": 96.75
+        },
+        {
+          "question": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
+          "absolute_change": 176949.377,
+          "pct_change": 12.72
+        },
+        {
+          "question": "Will the U.S. invade Iran before 2027?",
+          "absolute_change": 22530.778,
+          "pct_change": 13.4
+        }
+      ],
+      "top_volume_fallers": [
+        {
+          "question": "Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting?",
+          "absolute_change": -944829.3557,
+          "pct_change": -71.92
+        },
+        {
+          "question": "Will the Iranian regime fall before 2027?",
+          "absolute_change": -163349.9008,
+          "pct_change": -42.87
+        },
+        {
+          "question": "Will China invade Taiwan by end of 2026?",
+          "absolute_change": -126760.6739,
+          "pct_change": -64.64
+        },
+        {
+          "question": "Will François Hollande win the 2027 French presidential election?",
+          "absolute_change": -85917.1092,
+          "pct_change": -52.29
+        },
+        {
+          "question": "Will Marine Le Pen win the 2027 French presidential election?",
+          "absolute_change": -63143.2373,
+          "pct_change": -46.64
+        }
+      ],
+      "new_markets_vs_previous": 11
+    },
+    "google_trends": {
+      "top_risers": [
+        {
+          "keyword": "NATO",
+          "absolute_change": -19.15,
+          "pct_change": -2.38
+        },
+        {
+          "keyword": "Ukraine war",
+          "absolute_change": -36.44,
+          "pct_change": -16.73
+        },
+        {
+          "keyword": "Iran war",
+          "absolute_change": -75.62,
+          "pct_change": -24.96
+        },
+        {
+          "keyword": "oil price",
+          "absolute_change": -147.36,
+          "pct_change": -21.09
+        }
+      ],
+      "top_fallers": [
+        {
+          "keyword": "oil price",
+          "absolute_change": -147.36,
+          "pct_change": -21.09
+        },
+        {
+          "keyword": "Iran war",
+          "absolute_change": -75.62,
+          "pct_change": -24.96
+        },
+        {
+          "keyword": "Ukraine war",
+          "absolute_change": -36.44,
+          "pct_change": -16.73
+        },
+        {
+          "keyword": "NATO",
+          "absolute_change": -19.15,
+          "pct_change": -2.38
+        }
+      ],
+      "new_keywords_vs_previous": 0
+    },
+    "wikipedia_pageviews": {
+      "top_risers": [
+        {
+          "page": "Donald_Trump",
+          "absolute_change": 1584,
+          "pct_change": 4.31
+        },
+        {
+          "page": "Russo-Ukrainian_War",
+          "absolute_change": 80,
+          "pct_change": 4.76
+        },
+        {
+          "page": "Semiconductor",
+          "absolute_change": 15,
+          "pct_change": 1.0
+        },
+        {
+          "page": "Artificial_intelligence_regulation",
+          "absolute_change": 4,
+          "pct_change": 50.0
+        },
+        {
+          "page": "Kevin_Warsh",
+          "absolute_change": -52,
+          "pct_change": -4.05
+        }
+      ],
+      "top_fallers": [
+        {
+          "page": "China%E2%80%93United_States_trade_war",
+          "absolute_change": -1312,
+          "pct_change": -53.36
+        },
+        {
+          "page": "OPEC",
+          "absolute_change": -767,
+          "pct_change": -36.77
+        },
+        {
+          "page": "NATO",
+          "absolute_change": -637,
+          "pct_change": -11.67
+        },
+        {
+          "page": "Strait_of_Hormuz",
+          "absolute_change": -598,
+          "pct_change": -22.42
+        },
+        {
+          "page": "Federal_Reserve",
+          "absolute_change": -559,
+          "pct_change": -25.28
+        }
+      ],
+      "new_pages_vs_previous": 0
+    }
+  }
+}
