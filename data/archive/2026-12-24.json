@@ -1,0 +1,417 @@
+{
+  "schema_version": "1.2.0",
+  "date_utc": "2026-12-24",
+  "generated_at_utc": "2026-12-24T22:00:59Z",
+  "source_health": {
+    "polymarket": {
+      "status": "ok",
+      "row_count": 17,
+      "ok_count": 17,
+      "empty_count": 0,
+      "error_count": 0
+    },
+    "google_trends": {
+      "status": "ok",
+      "row_count": 14,
+      "ok_count": 14,
+      "empty_count": 0,
+      "error_count": 0
+    },
+    "wikipedia_pageviews": {
+      "status": "ok",
+      "row_count": 10,
+      "ok_count": 10,
+      "empty_count": 0,
+      "error_count": 0
+    }
+  },
+  "summary": {
+    "top_polymarket_questions": [
+      {
+        "question": "Trump out as President before 2027?",
+        "volume_24h": 460123.257341,
+        "yes_price": 0.0025,
+        "market_type": "binary"
+      },
+      {
+        "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+        "volume_24h": 333105.786282,
+        "yes_price": 0.875,
+        "market_type": "binary"
+      },
+      {
+        "question": "Will the U.S. invade Iran before 2027?",
+        "volume_24h": 211760.460897,
+        "yes_price": 0.0055,
+        "market_type": "binary"
+      }
+    ],
+    "top_filtered_noise_candidates": [
+      {
+        "question": "Boxing: Jake Paul vs. Cédric Doumbé",
+        "volume_24h": 3178967.888448,
+        "yes_price": null,
+        "market_type": "non_binary",
+        "reason": "sports_or_match_noise"
+      },
+      {
+        "question": "Wyoming vs. Tulane",
+        "volume_24h": 854947.402542,
+        "yes_price": null,
+        "market_type": "non_binary",
+        "reason": "expired"
+      },
+      {
+        "question": "Will Variational launch a token by December 31, 2026?",
+        "volume_24h": 479465.445178,
+        "yes_price": 0.4975,
+        "market_type": "binary",
+        "reason": "low_public_impact_or_unclear_relevance"
+      }
+    ],
+    "top_google_trends_keywords": [
+      {
+        "keyword": "gold price",
+        "score_mean_24h_anchor_normalized": 6184.66,
+        "score_last_anchor_normalized": 3100.0
+      },
+      {
+        "keyword": "interest rate",
+        "score_mean_24h_anchor_normalized": 1276.14,
+        "score_last_anchor_normalized": 700.0
+      },
+      {
+        "keyword": "oil price",
+        "score_mean_24h_anchor_normalized": 1180.45,
+        "score_last_anchor_normalized": 800.0
+      },
+      {
+        "keyword": "NATO",
+        "score_mean_24h_anchor_normalized": 1031.13,
+        "score_last_anchor_normalized": 1600.0
+      },
+      {
+        "keyword": "inflation",
+        "score_mean_24h_anchor_normalized": 850.23,
+        "score_last_anchor_normalized": 1300.0
+      }
+    ],
+    "top_wikipedia_pages": [
+      {
+        "page": "Donald_Trump",
+        "views": 39339
+      },
+      {
+        "page": "NATO",
+        "views": 4253
+      },
+      {
+        "page": "Strait_of_Hormuz",
+        "views": 1901
+      },
+      {
+        "page": "Federal_Reserve",
+        "views": 1816
+      },
+      {
+        "page": "Russo-Ukrainian_War",
+        "views": 1521
+      }
+    ],
+    "recurring_entities_across_sources": [
+      "AI",
+      "Iran",
+      "NATO",
+      "Oil",
+      "Trump"
+    ],
+    "signal_strength_by_source": {
+      "polymarket": "strong",
+      "google_trends": "strong",
+      "wikipedia_pageviews": "strong"
+    },
+    "narrative_hints": [
+      "Energy / oil-related attention is present.",
+      "Trump-related political / tariff attention is present.",
+      "Geopolitical / security attention is present.",
+      "AI / regulation / chip attention is present.",
+      "Iran-related geopolitical attention is present."
+    ],
+    "momentum_hints": [
+      "Google Trends risers: NATO (+98.44), Ukraine war (+76.78), Iran war (+62.85)",
+      "Wikipedia risers: Donald_Trump (+7335), NATO (+473), China%E2%80%93United_States_trade_war (+80)",
+      "Polymarket volume risers: Strait of Hormuz traffic returns to normal by December 31? (+119590.775), Trump out as President before 2027? (+77952.648), Will the Fed increase interest rates by 25 bps after the January 2027 meeting? (+60976.7497)"
+    ],
+    "prompt_ready_notes": [
+      "Use recurring_entities_across_sources to identify themes confirmed by multiple datasets.",
+      "Treat Google Trends anchor-normalized values as rough cross-chunk calibration, not exact absolute ranking.",
+      "Prefer entities that appear across at least 2 sources when writing the final sentiment brief.",
+      "Use delta_vs_previous_day to identify rising vs cooling attention.",
+      "If source health is partial or weak, explicitly say evidence is limited.",
+      "Use top_filtered_noise_candidates only for optional appendix / noise radar, not for the core macro radar."
+    ]
+  },
+  "top_signals": {
+    "polymarket": [
+      {
+        "question": "Trump out as President before 2027?",
+        "volume_24h": 460123.257341,
+        "yes_price": 0.0025,
+        "market_type": "binary"
+      },
+      {
+        "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+        "volume_24h": 333105.786282,
+        "yes_price": 0.875,
+        "market_type": "binary"
+      },
+      {
+        "question": "Will the U.S. invade Iran before 2027?",
+        "volume_24h": 211760.460897,
+        "yes_price": 0.0055,
+        "market_type": "binary"
+      },
+      {
+        "question": "Strait of Hormuz traffic returns to normal by December 31?",
+        "volume_24h": 178536.104911,
+        "yes_price": 0.003,
+        "market_type": "binary"
+      },
+      {
+        "question": "Will John McEntee win the 2028 US Presidential Election?",
+        "volume_24h": 165008.353556,
+        "yes_price": 0.038,
+        "market_type": "binary"
+      }
+    ],
+    "google_trends": [
+      {
+        "keyword": "gold price",
+        "score_mean_24h_anchor_normalized": 6184.66,
+        "score_last_anchor_normalized": 3100.0
+      },
+      {
+        "keyword": "interest rate",
+        "score_mean_24h_anchor_normalized": 1276.14,
+        "score_last_anchor_normalized": 700.0
+      },
+      {
+        "keyword": "oil price",
+        "score_mean_24h_anchor_normalized": 1180.45,
+        "score_last_anchor_normalized": 800.0
+      },
+      {
+        "keyword": "NATO",
+        "score_mean_24h_anchor_normalized": 1031.13,
+        "score_last_anchor_normalized": 1600.0
+      },
+      {
+        "keyword": "inflation",
+        "score_mean_24h_anchor_normalized": 850.23,
+        "score_last_anchor_normalized": 1300.0
+      }
+    ],
+    "wikipedia_pageviews": [
+      {
+        "page": "Donald_Trump",
+        "views": 39339
+      },
+      {
+        "page": "NATO",
+        "views": 4253
+      },
+      {
+        "page": "Strait_of_Hormuz",
+        "views": 1901
+      },
+      {
+        "page": "Federal_Reserve",
+        "views": 1816
+      },
+      {
+        "page": "Russo-Ukrainian_War",
+        "views": 1521
+      }
+    ]
+  },
+  "delta_summary": {
+    "notes": [
+      "Comparison is against the previously committed output file in the repo.",
+      "If the workflow is re-run on the same UTC date, comparison_type may be same_day_rerun instead of true previous-day.",
+      "Use rise/fall signals as relative momentum indicators, not as causal proof."
+    ]
+  },
+  "delta_top_signals": {
+    "polymarket": {
+      "top_volume_risers": [
+        {
+          "question": "Strait of Hormuz traffic returns to normal by December 31?",
+          "absolute_change": 119590.775,
+          "pct_change": 202.88
+        },
+        {
+          "question": "Trump out as President before 2027?",
+          "absolute_change": 77952.648,
+          "pct_change": 20.4
+        },
+        {
+          "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+          "absolute_change": 60976.7497,
+          "pct_change": 22.41
+        },
+        {
+          "question": "Will the U.S. invade Iran before 2027?",
+          "absolute_change": 52452.3533,
+          "pct_change": 32.93
+        },
+        {
+          "question": "US x Iran effective ceasefire continues through December 31, 2026?",
+          "absolute_change": 14385.6552,
+          "pct_change": 18.92
+        }
+      ],
+      "top_volume_fallers": [
+        {
+          "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+          "absolute_change": -227890.7032,
+          "pct_change": -71.61
+        },
+        {
+          "question": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
+          "absolute_change": -72534.0087,
+          "pct_change": -53.67
+        },
+        {
+          "question": "Will John McEntee win the 2028 US Presidential Election?",
+          "absolute_change": -21724.8177,
+          "pct_change": -11.63
+        },
+        {
+          "question": "Russia x Ukraine ceasefire by December 31, 2026?",
+          "absolute_change": 4218.0767,
+          "pct_change": 4.82
+        },
+        {
+          "question": "US x Iran effective ceasefire continues through December 31, 2026?",
+          "absolute_change": 14385.6552,
+          "pct_change": 18.92
+        }
+      ],
+      "new_markets_vs_previous": 8
+    },
+    "google_trends": {
+      "top_risers": [
+        {
+          "keyword": "NATO",
+          "absolute_change": 98.44,
+          "pct_change": 10.55
+        },
+        {
+          "keyword": "Ukraine war",
+          "absolute_change": 76.78,
+          "pct_change": 20.81
+        },
+        {
+          "keyword": "Iran war",
+          "absolute_change": 62.85,
+          "pct_change": 10.76
+        },
+        {
+          "keyword": "interest rate",
+          "absolute_change": 57.09,
+          "pct_change": 4.68
+        },
+        {
+          "keyword": "China US",
+          "absolute_change": 36.8,
+          "pct_change": 15.63
+        }
+      ],
+      "top_fallers": [
+        {
+          "keyword": "inflation",
+          "absolute_change": -47.21,
+          "pct_change": -5.26
+        },
+        {
+          "keyword": "OPEC",
+          "absolute_change": -18.16,
+          "pct_change": -74.58
+        },
+        {
+          "keyword": "chip export",
+          "absolute_change": -15.17,
+          "pct_change": -33.06
+        },
+        {
+          "keyword": "gold price",
+          "absolute_change": -9.39,
+          "pct_change": -0.15
+        },
+        {
+          "keyword": "China economy",
+          "absolute_change": -3.23,
+          "pct_change": -49.46
+        }
+      ],
+      "new_keywords_vs_previous": 0
+    },
+    "wikipedia_pageviews": {
+      "top_risers": [
+        {
+          "page": "Donald_Trump",
+          "absolute_change": 7335,
+          "pct_change": 22.92
+        },
+        {
+          "page": "NATO",
+          "absolute_change": 473,
+          "pct_change": 12.51
+        },
+        {
+          "page": "China%E2%80%93United_States_trade_war",
+          "absolute_change": 80,
+          "pct_change": 6.92
+        },
+        {
+          "page": "Russo-Ukrainian_War",
+          "absolute_change": 48,
+          "pct_change": 3.26
+        },
+        {
+          "page": "Federal_Reserve",
+          "absolute_change": 12,
+          "pct_change": 0.67
+        }
+      ],
+      "top_fallers": [
+        {
+          "page": "OPEC",
+          "absolute_change": -242,
+          "pct_change": -16.53
+        },
+        {
+          "page": "Kevin_Warsh",
+          "absolute_change": -102,
+          "pct_change": -8.53
+        },
+        {
+          "page": "Semiconductor",
+          "absolute_change": -55,
+          "pct_change": -3.84
+        },
+        {
+          "page": "Strait_of_Hormuz",
+          "absolute_change": -11,
+          "pct_change": -0.58
+        },
+        {
+          "page": "Artificial_intelligence_regulation",
+          "absolute_change": -3,
+          "pct_change": -30.0
+        }
+      ],
+      "new_pages_vs_previous": 0
+    }
+  }
+}
